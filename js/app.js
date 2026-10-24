@@ -1207,6 +1207,65 @@
     } catch (e) { /* ignore */ }
   }
 
+  /* ------------------- one-time in-store migration ------------------- */
+  function applyPresetFields(live, preset) {
+    ['name', 'template', 'accent', 'accent2', 'lang', 'personal', 'extra',
+      'experience', 'education', 'skills', 'languages', 'projects', 'certifications'
+    ].forEach(function (key) {
+      if (preset[key] !== undefined) live[key] = JSON.parse(JSON.stringify(preset[key]));
+    });
+    live.updated = Date.now();
+  }
+
+  function migrateInStoreCvs() {
+    try {
+      if (localStorage.getItem('sirati.migrate.inStore.v1')) return;
+      var presets = window.CV_PRESETS || [];
+      var phonePreset = presets.filter(function (p) {
+        return p.name && p.name.indexOf('مبيعات وخدمة عملاء') !== -1;
+      })[0];
+      var storePreset = presets.filter(function (p) {
+        return p.name && p.name.indexOf('مبيعات داخل المتجر') !== -1;
+      })[0];
+      var changed = false;
+
+      state.cvs.forEach(function (cv) {
+        var jobTitle = cv.personal && cv.personal.jobTitle ? cv.personal.jobTitle : '';
+        if (storePreset && (cv.name.indexOf('مبيعات') !== -1 &&
+            /جلب عملاء|تقفيل صفقات/.test(jobTitle))) {
+          applyPresetFields(cv, storePreset);
+          changed = true;
+        }
+        if (phonePreset && cv.personal && cv.personal.fullName === 'محمد البخيتي' &&
+            cv.name && cv.name.indexOf('مبيعات وخدمة عملاء') !== -1 &&
+            (cv.personal.summary || '').indexOf('داخل المتجر') === -1) {
+          applyPresetFields(cv, phonePreset);
+          changed = true;
+        }
+      });
+
+      try {
+        var phoneCv = state.cvs.filter(function (c) {
+          return c.name && c.name.indexOf('مبيعات وخدمة عملاء') !== -1;
+        })[0];
+        if (phoneCv) {
+          var career = JSON.parse(localStorage.getItem('sirati.career.v1') || '{}');
+          var jobs = Array.isArray(career.jobs) ? career.jobs : [];
+          jobs.forEach(function (job) {
+            if (job.id === 'job_mobile_sales_2026' && !job.cvId) {
+              job.cvId = phoneCv.id;
+              job.cvName = phoneCv.name;
+            }
+          });
+          localStorage.setItem('sirati.career.v1', JSON.stringify(career));
+        }
+      } catch (e2) { /* ignore career migration */ }
+
+      localStorage.setItem('sirati.migrate.inStore.v1', '1');
+      if (changed) saveNow();
+    } catch (e) { /* ignore migration errors */ }
+  }
+
   /* ------------------------- public API ------------------------- */
   window.Sirati = {
     showView: showView,
@@ -1221,6 +1280,7 @@
   function boot() {
     state = loadState();
     importPresets();
+    migrateInStoreCvs();
     applyTheme(state.ui.theme);
     applyI18n();
     renderHome();
