@@ -9,6 +9,7 @@
   var Exporter = window.Exporter;
   var STORE = 'sirati.cv.v1';
   var PRESET_KEY = 'sirati.presets.v1';
+  var TPL_KEY = 'sirati.templates.v1';
 
   var LISTS = ['experience', 'education', 'skills', 'languages', 'projects', 'certifications'];
   var BLANKS = {
@@ -417,6 +418,7 @@
       return;
     }
     grid.innerHTML = cvs.map(cardHtml).join('');
+    renderTemplates();
   }
 
   function openEditor(id) {
@@ -968,6 +970,23 @@
       if (act === 'del') confirmDelete(id);
     });
 
+    var saveTplBtn = $('#btnSaveTpl');
+    if (saveTplBtn) saveTplBtn.addEventListener('click', saveCurrentAsTemplate);
+
+    var tplGridEl = $('#tplGrid');
+    if (tplGridEl) {
+      tplGridEl.addEventListener('click', function (e) {
+        var btn = e.target.closest('[data-tpl-act]');
+        if (!btn) return;
+        var card = btn.closest('[data-tpl-id]');
+        if (!card) return;
+        var id = card.getAttribute('data-tpl-id');
+        var act = btn.getAttribute('data-tpl-act');
+        if (act === 'use') useTemplate(id);
+        if (act === 'del') deleteTemplate(id);
+      });
+    }
+
     $('#cvGrid').addEventListener('keydown', function (e) {
       if (e.key !== 'Enter' && e.key !== ' ') return;
       var thumb = e.target.closest('.card-thumb');
@@ -1232,6 +1251,97 @@
     }
   }
 
+  /* ------------------- قوالبي المحفوظة ------------------- */
+  function loadTemplates() {
+    try {
+      var raw = JSON.parse(localStorage.getItem(TPL_KEY) || '[]');
+      return Array.isArray(raw) ? raw : [];
+    } catch (e) { return []; }
+  }
+
+  function persistTemplates(list) {
+    try { localStorage.setItem(TPL_KEY, JSON.stringify(list)); } catch (e) { /* ممتلئ */ }
+  }
+
+  function saveCurrentAsTemplate() {
+    var cv = getCurrent();
+    if (!cv) return;
+    var base = (cv.name || (state.ui.lang === 'ar' ? 'قالب' : 'Template')).trim();
+    var label = window.prompt(
+      state.ui.lang === 'ar'
+        ? 'اسم القالب (يظهر في قسم «قوالبي المحفوظة»):'
+        : 'Template name:',
+      base
+    );
+    if (label === null) return;
+    label = String(label).trim();
+    if (!label) return;
+
+    var list = loadTemplates();
+    var snap = JSON.parse(JSON.stringify(cv));
+    snap.id = CV.uid();
+    snap.name = label;
+    snap.updated = Date.now();
+    list.unshift(snap);
+    persistTemplates(list);
+    renderTemplates();
+    saveNow();
+    toast(state.ui.lang === 'ar' ? 'حُفظ القالب: ' + label : 'Template saved: ' + label);
+  }
+
+  function useTemplate(id) {
+    var list = loadTemplates();
+    var tpl = list.filter(function (x) { return x.id === id; })[0];
+    if (!tpl) return;
+    var copy = JSON.parse(JSON.stringify(tpl));
+    copy.id = CV.uid();
+    copy.name = tpl.name + (state.ui.lang === 'ar' ? ' — نسخة' : ' — copy');
+    copy.created = Date.now();
+    copy.updated = Date.now();
+    state.cvs.push(normalizeCv(copy));
+    saveNow();
+    renderHome();
+    toast(state.ui.lang === 'ar' ? 'أُنشئت سيرة من القالب.' : 'CV created from template.');
+  }
+
+  function deleteTemplate(id) {
+    var list = loadTemplates().filter(function (x) { return x.id !== id; });
+    persistTemplates(list);
+    renderTemplates();
+    toast(state.ui.lang === 'ar' ? 'حُذف القالب.' : 'Template deleted.');
+  }
+
+  function templateCardHtml(cv) {
+    return '<article class="cv-card tpl-card" data-tpl-id="' + cv.id + '">' +
+      '<div class="card-thumb">' +
+        '<span class="card-ats">' + CV.esc(state.ui.lang === 'ar' ? 'قالب' : 'Template') + '</span>' +
+        '<div class="thumb-inner">' + CV.renderCv(cv) + '</div>' +
+      '</div>' +
+      '<div class="card-body">' +
+        '<h3 title="' + CV.esc(cv.name) + '">' + CV.esc(cv.name) + '</h3>' +
+        '<div class="card-meta">' + CV.esc(CV.templateName(cv.template, state.ui.lang)) +
+          ' · ' + fmtDate(cv.updated || Date.now()) + '</div>' +
+        '<div class="card-actions">' +
+          '<button class="btn sm" type="button" data-tpl-act="use">' +
+            (state.ui.lang === 'ar' ? 'استخدام القالب' : 'Use template') + '</button>' +
+          '<button class="btn sm danger" type="button" data-tpl-act="del" title="' +
+            (state.ui.lang === 'ar' ? 'حذف القالب' : 'Delete') + '">✕</button>' +
+        '</div>' +
+      '</div>' +
+    '</article>';
+  }
+
+  function renderTemplates() {
+    var grid = $('#tplGrid');
+    var head = $('#tplHead');
+    var count = $('#tplCount');
+    if (!grid) return;
+    var list = loadTemplates();
+    if (head) head.hidden = !list.length;
+    if (count) count.textContent = list.length ? '· ' + list.length : '';
+    grid.innerHTML = list.map(templateCardHtml).join('');
+  }
+
   function duplicateCv(id) {
     var src = state.cvs.filter(function (c) { return c.id === id; })[0];
     if (!src) return;
@@ -1299,22 +1409,27 @@
   }
 
   /* ------------------- preset CVs (once) ------------------- */
+  var PRESET_SEEN = 8;   /* عدد القوالب قبل إضافة قالبَي القرطاسية والسفر — ترحيل الإصدار القديم */
+
   function importPresets() {
     try {
-      if (localStorage.getItem(PRESET_KEY)) return;
       var list = window.CV_PRESETS;
-      if (Array.isArray(list) && list.length) {
-        var added = 0;
-        list.forEach(function (raw) {
-          var cv = normalizeCv(raw);
-          var exists = state.cvs.some(function (c) {
-            return c.name === cv.name && c.personal.fullName === cv.personal.fullName;
-          });
-          if (!exists) { state.cvs.push(cv); added++; }
+      if (!Array.isArray(list) || !list.length) return;
+      var raw = localStorage.getItem(PRESET_KEY);
+      var n = 0;
+      if (raw === '1') n = Math.min(PRESET_SEEN, list.length);
+      else if (raw) { try { n = JSON.parse(raw).n || 0; } catch (e) { n = 0; } }
+      if (n >= list.length) return;          /* لا جديد */
+      var added = 0;
+      for (var i = n; i < list.length; i++) {
+        var cv = normalizeCv(list[i]);
+        var exists = state.cvs.some(function (c) {
+          return c.name === cv.name && c.personal.fullName === cv.personal.fullName;
         });
-        if (added) saveNow();
+        if (!exists) { state.cvs.push(cv); added++; }
       }
-      localStorage.setItem(PRESET_KEY, '1');
+      if (added) saveNow();
+      localStorage.setItem(PRESET_KEY, JSON.stringify({ n: list.length }));
     } catch (e) { /* ignore */ }
   }
 

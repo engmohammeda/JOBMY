@@ -1457,6 +1457,15 @@ html[data-theme="dark"] .preview-pane{
       </div>
     </div>
     <div id="cvGrid" class="cv-grid"></div>
+
+    <div class="section-head" id="tplHead" hidden>
+      <h2>قوالبي المحفوظة</h2>
+      <span class="count" id="tplCount"></span>
+      <div class="section-head-actions">
+        <span class="hint" style="font-size:.82rem;opacity:.7">تُحفظ القوالب داخل متصفحك وتُستخدم لإنشاء سيرة جديدة بضغطة</span>
+      </div>
+    </div>
+    <div id="tplGrid" class="cv-grid"></div>
   </section>
 
   <!-- ================= EDITOR ================= -->
@@ -1479,6 +1488,10 @@ html[data-theme="dark"] .preview-pane{
         </div>
         <div class="swatches" id="swatches"></div>
         <select class="select" id="tplSelect" aria-label="Template"></select>
+        <button class="btn sm" id="btnSaveTpl" type="button" title="احفظ هذه السيرة كقالب لإعادة استخدامها لاحقًا">
+          <span aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4.2L6 21z"/></svg></span>
+          <span>حفظ كقالب</span>
+        </button>
         <div class="menu-wrap">
           <button class="btn primary sm" id="btnExport" type="button">
             <span aria-hidden="true">⤓</span><span data-i18n="exportBtn">تصدير</span><span aria-hidden="true" style="opacity:.7">▾</span>
