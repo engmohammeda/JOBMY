@@ -83,9 +83,12 @@
 .tpl-elite .el-text{margin-top:.8mm;font-size:9.1pt;line-height:1.7}
 
 /* ---------- skills ---------- */
-.tpl-elite .el-skills{display:grid;grid-template-columns:32mm minmax(0,1fr);column-gap:6mm;row-gap:1.8mm;margin:0}
+.tpl-elite .el-skills{display:grid;grid-template-columns:35mm minmax(0,1fr);column-gap:5mm;row-gap:1.7mm;margin:0}
 .tpl-elite .el-skills dt{font-size:8.55pt;font-weight:600;color:var(--el-ink);line-height:1.6;padding-top:.1mm}
-.tpl-elite .el-skills dd{font-size:8.9pt;line-height:1.6;color:var(--el-body);margin:0}
+.tpl-elite .el-skills dd{font-size:8.9pt;line-height:1.6;color:var(--el-body);margin:0;text-align:start}
+.tpl-elite .el-skills dd span{display:inline-block;white-space:nowrap;unicode-bidi:isolate}
+.tpl-elite .el-skills dd i{display:inline-block}
+.tpl-elite .el-skills dd i{unicode-bidi:isolate}
 .tpl-elite .el-skills dd i{font-style:normal;color:var(--cv-accent2);margin:0 1.1mm;opacity:.85}
 
 /* ---------- three columns ---------- */

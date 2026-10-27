@@ -10,6 +10,9 @@ Outputs                 →  cv-elite.html  ·  cv-elite.pdf  ·  cv-elite.docx
     python3 cv/build_elite.py --html     # HTML فقط
     python3 cv/build_elite.py --pdf      # PDF فقط (يتطلب playwright + chromium)
     python3 cv/build_elite.py --docx     # Word فقط (يتطلب python-docx)
+
+سيرة أخرى من ملف بيانات مختلف:
+    python3 cv/build_elite.py --data=cv/elite/data-stationery.json --out=cv-elite-stationery
 """
 from __future__ import annotations
 
@@ -22,7 +25,8 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 FONT_DIR = os.path.join(ROOT, "fonts", "plex")
-DATA_PATH = os.path.join(HERE, "elite", "data.json")
+DATA_PATH = os.path.join(HERE, "elite", "data.json")   # يُغيَّر عبر --data
+BASE_NAME = "cv-elite"                                  # يُغيَّر عبر --out
 CSS_PATH = os.path.join(HERE, "elite", "cv.css")          # ورقة السيرة المستقلة
 TPL_CSS_PATH = os.path.join(HERE, "elite", "template.css")  # نفس القالب داخل التطبيق
 OUT = HERE
@@ -250,7 +254,7 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
 def save_html() -> str:
     data = load_data()
     html = build_html(data)
-    path = os.path.join(OUT, "cv-elite.html")
+    path = os.path.join(OUT, BASE_NAME + ".html")
     with open(path, "w", encoding="utf-8") as fh:
         fh.write(html)
     return path
@@ -283,7 +287,7 @@ def embed_into_app() -> None:
 # --------------------------------------------------------------------------
 def save_pdf() -> str:
     html_path = save_html()
-    pdf_path = os.path.join(OUT, "cv-elite.pdf")
+    pdf_path = os.path.join(OUT, BASE_NAME + ".pdf")
     try:
         from playwright.sync_api import sync_playwright
     except ImportError:  # pragma: no cover
@@ -491,15 +495,25 @@ def save_docx() -> str:
     par = para(space_after=0)
     run(par, "\u200e" + p["phone"] + " · " + p["email"] + "\u200e", size=7.6, color=muted, ltr=True)
 
-    path = os.path.join(OUT, "cv-elite.docx")
+    path = os.path.join(OUT, BASE_NAME + ".docx")
     doc.save(path)
     return path
 
 
 # --------------------------------------------------------------------------
 def main() -> None:
-    args = sys.argv[1:]
-    todo = set(args) if args else {"--embed", "--html", "--pdf", "--docx"}
+    global DATA_PATH, BASE_NAME
+    argv = sys.argv[1:]
+    todo = {a for a in argv if a.startswith("--") and "=" not in a}
+    for a in argv:
+        if a.startswith("--data="):
+            DATA_PATH = os.path.abspath(a.split("=", 1)[1])
+        elif a.startswith("--out="):
+            BASE_NAME = a.split("=", 1)[1]
+    if not todo:
+        todo = {"--html", "--pdf", "--docx"}
+        if BASE_NAME == "cv-elite":
+            todo.add("--embed")
     if "--embed" in todo:
         embed_into_app()
     if "--html" in todo:

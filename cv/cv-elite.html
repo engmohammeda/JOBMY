@@ -162,12 +162,14 @@ bdi{ unicode-bidi:isolate }
 }
 
 /* skills */
-.skills{ display:grid; grid-template-columns:32mm minmax(0,1fr); column-gap:6mm; row-gap:1.8mm }
+.skills{ display:grid; grid-template-columns:35mm minmax(0,1fr); column-gap:5mm; row-gap:1.7mm }
 .skills dt{
   font-size:8.55pt; font-weight:600; color:var(--ink);
   line-height:1.6; padding-top:.1mm;
 }
-.skills dd{ font-size:8.9pt; line-height:1.6; color:var(--body) }
+.skills dd{ font-size:8.9pt; line-height:1.6; color:var(--body); text-align:start }
+.skills dd span{ display:inline-block; white-space:nowrap; unicode-bidi:isolate }
+.skills dd .dot{ white-space:nowrap }
 .skills .dot{ color:var(--accent2); margin:0 1.1mm; opacity:.85 }
 
 /* columns grid */
