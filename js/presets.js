@@ -1034,5 +1034,175 @@
     ]
   });
 
+  /* ---------------- 14) Nature Conservation Volunteer — EN ---------------- */
+  PRESETS.push({
+    name: 'Mohammed Albukhaiti — Nature Conservation Volunteer (EN)',
+    template: 'elite',
+    accent: '#1E4436',
+    accent2: '#A9812F',
+    lang: 'en',
+    personal: {
+      fullName: 'Mohammed Albukhaiti Ali Albukhaiti',
+      jobTitle: 'Applicant — Nature Conservation Volunteer Programme',
+      email: 'Mohammedalbkhty@gmail.com',
+      phone: '+966 56 674 3293',
+      city: 'Riyadh, Saudi Arabia · Yemeni national',
+      website: 'https://engmohammeda.github.io/portfolio/',
+      linkedin: 'https://www.linkedin.com/in/mohammed-albukhaiti-215a41302/',
+      github: '', behance: '', x: '', photo: '',
+      summary: 'Motivated applicant with a technical background in surveying: a two-year Technical Diploma in Surveying and Roads (92.67%, Excellent) and a 40-hour Survey Engineer Diploma graded 95% (Excellent). Trained in field data collection with Total Station and GPS/GNSS, topographic mapping and accurate documentation — skills that carry directly into wildlife observation, habitat mapping and conservation records. Ready for outdoor fieldwork, reliable in a team, and committed to learning German before the placement.'
+    },
+    extra: {
+      mini: 'Curriculum Vitae',
+      compact: true,
+      english: 'Field surveying · Data documentation · Outdoor work',
+      intro: '', highlights: [], offerTitle: '', offerItems: [],
+      processTitle: '', process: [], gridTitle: '', grid: [], tools: [],
+      readinessTitle: 'Availability',
+      readiness: [
+        'Preferred start: 1 March 2027 · Preferred duration: 12 months',
+        'Date of birth: 3 June 2002 · Nationality: Yemeni',
+        'Currently residing in Saudi Arabia; requires a German volunteer visa and is ready to complete all procedures',
+        'References available upon request'
+      ],
+      footerNote: 'Mohammed Albukhaiti — Application for a Nature Conservation Volunteer Position',
+      whatsapp: '966566743293'
+    },
+    experience: [
+      {
+        role: 'Professional Training — Survey Engineer Diploma',
+        company: 'BIM Masters Center for Training and Qualification · Ministry of Education, Republic of Yemen',
+        start: '26 July 2025', end: '20 August 2025', current: false,
+        description: '40-hour programme graded 95% overall (Excellent), certificate no. BIM-3226.\nTotal Station 20 hrs (97%) and GPS/GNSS 15 hrs (92%): station setup, stake-out, traverses, field data collection and transfer.\nTotal Station field practice 5 hrs (96%): field notes, checks and site documentation.'
+      },
+      {
+        role: 'Surveying Fieldwork — Diploma Coursework',
+        company: 'Technical Institute of Commerce & Industry — Ibb, Yemen',
+        start: '2024', end: '2025', current: false,
+        description: 'Control points, levelling and traverses in the field; topographic maps and cross-sections produced from the collected data.\nRoad surveying and design coursework: alignment, earthwork quantities and structural road design in AutoCAD.'
+      },
+      {
+        role: 'Customer Service & Retail Assistant',
+        company: 'Bookshop & Service Centre · Retail Store',
+        start: '2023', end: '2026', current: false,
+        description: 'Customer service, daily records and Excel reporting with accuracy — the same discipline required for field logs and conservation records.'
+      }
+    ],
+    education: [{
+      degree: 'Technical Diploma in Surveying & Roads (2 years)',
+      school: 'Technical Institute of Commerce & Industry — Ibb, Yemen',
+      start: '', end: '2024 — 2025', current: false,
+      note: '92.67% (Excellent) · Surveying, Surveying Instruments, Maps & Drawing, Road Surveying, AutoCAD, Occupational Safety.'
+    }],
+    skills: [
+      { name: 'Wildlife observation interest', level: 4, group: 'Observation & Documentation' },
+      { name: 'Field notes', level: 5, group: 'Observation & Documentation' },
+      { name: 'Record keeping', level: 5, group: 'Observation & Documentation' },
+      { name: 'Photo documentation', level: 4, group: 'Observation & Documentation' },
+      { name: 'Total Station', level: 4, group: 'Surveying & Mapping' },
+      { name: 'GPS/GNSS', level: 4, group: 'Surveying & Mapping' },
+      { name: 'Topographic maps', level: 4, group: 'Surveying & Mapping' },
+      { name: 'Cross-sections', level: 4, group: 'Surveying & Mapping' },
+      { name: 'Excel', level: 4, group: 'Data, Teamwork & Field Readiness' },
+      { name: 'Data entry', level: 5, group: 'Data, Teamwork & Field Readiness' },
+      { name: 'Accuracy checks', level: 5, group: 'Data, Teamwork & Field Readiness' },
+      { name: 'Teamwork · Safety · Outdoor readiness', level: 5, group: 'Data, Teamwork & Field Readiness' }
+    ],
+    languages: [
+      { name: 'Arabic', level: 5, note: 'Native', group: '' },
+      { name: 'English', level: 2, note: 'Basic (A2) — improving', group: '' },
+      { name: 'German', level: 1, note: 'Beginner — committed to reaching B1 before departure', group: '' }
+    ],
+    projects: [],
+    certifications: [
+      { name: 'Survey Engineer Diploma — BIM Masters (40 hrs, 95% Excellent, No. BIM-3226)', issuer: '', year: '' },
+      { name: 'Total Station 20 hrs (97%) · GPS/GNSS 15 hrs (92%) · Field practice 5 hrs (96%)', issuer: '', year: '' }
+    ]
+  });
+
+  /* ---------------- 15) تطوّع حماية الطبيعة — عربي ---------------- */
+  PRESETS.push({
+    name: 'محمد البخيتي — تطوّع حماية الطبيعة',
+    template: 'elite',
+    accent: '#1E4436',
+    accent2: '#A9812F',
+    lang: 'ar',
+    personal: Object.assign({}, CONTACT, {
+      fullName: 'محمد البخيتي علي البخيتي',
+      jobTitle: 'متقدّم — برنامج تطوّع في حماية الطبيعة',
+      summary: 'متقدّم مُجدّ ومسؤول، بخلفية تقنية في المساحة: دبلوم تقني في المساحة والطرق لمدة سنتين (92.67% — ممتاز)، ودبلوم مساح هندسي لمدة 40 ساعة بتقدير 95% (ممتاز). تدرّبت على جمع البيانات الميدانية بأجهزة المحطة الشاملة وGPS/GNSS، وعلى إعداد الخرائط الطبوغرافية وتوثيق الملاحظات بدقة، وهي مهارات تنتقل مباشرة إلى مراقبة الحياة الفطرية ورسم الموائل وسجلات حفظ الطبيعة. مستعدّ للعمل الميداني الخارجي، وموثوق في العمل الجماعي، وملتزم بتعلّم الألمانية قبل بدء البرنامج.'
+    }),
+    extra: {
+      mini: 'سيرة ذاتية',
+      compact: true,
+      english: 'مساحة ميدانية · توثيق البيانات · العمل الخارجي',
+      intro: '', highlights: [], offerTitle: '', offerItems: [],
+      processTitle: '', process: [], gridTitle: '', grid: [], tools: [],
+      readinessTitle: 'الجاهزية',
+      readiness: [
+        'تاريخ البدء المفضّل: 1 مارس 2027 · المدة المفضّلة: 12 شهرًا',
+        'تاريخ الميلاد: 3 يونيو 2002 · الجنسية: يمني',
+        'مقيم حاليًا في المملكة العربية السعودية، ويحتاج إلى تأشيرة تطوّع ألمانية، ومستعد لاستكمال كافة الإجراءات',
+        'المراجع: تُقدَّم عند الطلب'
+      ],
+      footerNote: 'محمد البخيتي — طلب تطوّع في حماية الطبيعة',
+      whatsapp: '966566743293'
+    },
+    experience: [
+      {
+        role: 'تدريب مهني — دبلوم مساح هندسي',
+        company: 'مركز BIM Masters للتدريب والتأهيل · وزارة التعليم العالي — الجمهورية اليمنية',
+        start: '26 يوليو 2025', end: '20 أغسطس 2025', current: false,
+        description: 'برنامج تدريبي لمدة 40 ساعة، بتقدير عام 95% (ممتاز)، رقم الشهادة BIM-3226.\nالمحطة الشاملة 20 ساعة (97%) وGPS/GNSS 15 ساعة (92%): تركيب الجهاز وتوجيهه، وتوقيع النقاط، وأعمال الترافرس، وجمع البيانات الميدانية ونقلها.\nتدريب ميداني على المحطة الشاملة 5 ساعات (96%): تدوين الملاحظات والتحقق والتوثيق.'
+      },
+      {
+        role: 'أعمال مساحية ميدانية — تطبيقات الدبلوم',
+        company: 'المعهد التقني للتجارة والصناعة — إب، اليمن',
+        start: '2024', end: '2025', current: false,
+        description: 'تثبيت نقاط التحكم وأعمال التسوية والترافرس ميدانيًا، وإعداد الخرائط الطبوغرافية والمقاطع من البيانات المجمّعة.\nمقرر مساحة وتصميم الطرق: المحاذاة وكميات الحفر والردم والتصميم الإنشائي للطرق باستخدام AutoCAD.'
+      },
+      {
+        role: 'موظف خدمة عملاء ومبيعات',
+        company: 'مكتبة ومركز خدمات · متجر تجزئة',
+        start: '2023', end: '2026', current: false,
+        description: 'خدمة العملاء وتنظيم السجلات اليومية وإعداد التقارير على Excel بدقة — ذات الانضباط المطلوب لسجلات الميدان والتوثيق.'
+      }
+    ],
+    education: [{
+      degree: 'دبلوم تقني في المساحة والطرق (سنتان)',
+      school: 'المعهد التقني للتجارة والصناعة — إب، اليمن',
+      start: '', end: '2024 — 2025', current: false,
+      note: '92.67% (ممتاز) · المساحة، أجهزة المساحة، الخرائط والرسم، مساحة الطرق، التصميم الإنشائي للطرق، AutoCAD، السلامة المهنية.'
+    }],
+    skills: [
+      { name: 'اهتمام بمراقبة الحياة الفطرية', level: 4, group: 'الملاحظة والتوثيق' },
+      { name: 'تدوين الملاحظات الميدانية', level: 5, group: 'الملاحظة والتوثيق' },
+      { name: 'حفظ السجلات', level: 5, group: 'الملاحظة والتوثيق' },
+      { name: 'التوثيق بالصور', level: 4, group: 'الملاحظة والتوثيق' },
+      { name: 'المحطة الشاملة', level: 4, group: 'المساحة والخرائط' },
+      { name: 'GPS/GNSS', level: 4, group: 'المساحة والخرائط' },
+      { name: 'الخرائط الطبوغرافية', level: 4, group: 'المساحة والخرائط' },
+      { name: 'المقاطع والقطاعات', level: 4, group: 'المساحة والخرائط' },
+      { name: 'Excel', level: 4, group: 'البيانات والحاسب' },
+      { name: 'إدخال البيانات', level: 5, group: 'البيانات والحاسب' },
+      { name: 'تدقيق الأرقام', level: 5, group: 'البيانات والحاسب' },
+      { name: 'Word', level: 5, group: 'البيانات والحاسب' },
+      { name: 'العمل الجماعي', level: 5, group: 'الفريق والجاهزية الميدانية' },
+      { name: 'الالتزام بالمواعيد', level: 5, group: 'الفريق والجاهزية الميدانية' },
+      { name: 'إتباع تعليمات السلامة', level: 4, group: 'الفريق والجاهزية الميدانية' },
+      { name: 'الجاهزية للعمل الخارجي', level: 5, group: 'الفريق والجاهزية الميدانية' }
+    ],
+    languages: [
+      { name: 'العربية', level: 5, note: 'اللغة الأم', group: '' },
+      { name: 'الإنجليزية', level: 2, note: 'أساسي (A2) — قيد التحسين', group: '' },
+      { name: 'الألمانية', level: 1, note: 'مبتدئ — ملتزم بالوصول إلى B1 قبل السفر', group: '' }
+    ],
+    projects: [],
+    certifications: [
+      { name: 'دبلوم مساح هندسي — BIM Masters (40 ساعة، 95% ممتاز، رقم BIM-3226)', issuer: '', year: '' },
+      { name: 'المحطة الشاملة 20 س (97%) · GPS/GNSS 15 س (92%) · تدريب ميداني 5 س (96%)', issuer: '', year: '' }
+    ]
+  });
+
   window.CV_PRESETS = PRESETS;
 })();

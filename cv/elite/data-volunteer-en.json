@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "lang": "en",
+    "updated": "October 2026",
+    "fileBase": "cv-volunteer-en",
+    "title": "Mohammed Albukhaiti — Nature Conservation Volunteer Application",
+    "accent": "#1E4436",
+    "accent2": "#A9812F",
+    "compact": true
+  },
+  "personal": {
+    "fullName": "Mohammed Albukhaiti Ali Albukhaiti",
+    "jobTitle": "Applicant — Nature Conservation Volunteer Programme",
+    "jobTitleLine2": "Field surveying · Data documentation · Outdoor work",
+    "eyebrow": "Curriculum Vitae",
+    "status": "Available March 2027",
+    "phone": "+966 56 674 3293",
+    "email": "Mohammedalbkhty@gmail.com",
+    "city": "Riyadh, Saudi Arabia · Yemeni national",
+    "linkedin": "linkedin.com/in/mohammed-albukhaiti-215a41302",
+    "linkedinUrl": "https://www.linkedin.com/in/mohammed-albukhaiti-215a41302/",
+    "website": "engmohammeda.github.io/portfolio",
+    "websiteUrl": "https://engmohammeda.github.io/portfolio/"
+  },
+  "summary": "Motivated applicant with a technical background in surveying: a two-year Technical Diploma in Surveying and Roads (92.67%, Excellent) and a 40-hour Survey Engineer Diploma graded 95% (Excellent). Trained in field data collection with Total Station and GPS/GNSS, topographic mapping and accurate documentation — skills that carry directly into wildlife observation, habitat mapping and conservation records. Ready for outdoor fieldwork, reliable in a team, and committed to learning German before the placement.",
+  "experience": [
+    {
+      "role": "Professional Training — Survey Engineer Diploma",
+      "org": "BIM Masters Center for Training and Qualification · Ministry of Education, Republic of Yemen",
+      "start": "26 July 2025",
+      "end": "20 August 2025",
+      "current": false,
+      "bullets": [
+        "40-hour programme graded 95% overall (Excellent), certificate no. BIM-3226.",
+        "Total Station 20 hrs (97%) and GPS/GNSS 15 hrs (92%): station setup, stake-out, traverses, field data collection and transfer.",
+        "Total Station field practice 5 hrs (96%): field notes, checks and site documentation."
+      ]
+    },
+    {
+      "role": "Surveying Fieldwork — Diploma Coursework",
+      "org": "Technical Institute of Commerce & Industry — Ibb, Yemen",
+      "start": "2024",
+      "end": "2025",
+      "current": false,
+      "bullets": [
+        "Control points, levelling and traverses in the field; topographic maps and cross-sections produced from the collected data.",
+        "Road surveying and design coursework: alignment, earthwork quantities and structural road design in AutoCAD."
+      ]
+    },
+    {
+      "role": "Customer Service & Retail Assistant",
+      "org": "Bookshop & Service Centre · Retail Store",
+      "start": "2023",
+      "end": "2026",
+      "current": false,
+      "bullets": [
+        "Customer service, daily records and Excel reporting with accuracy — the same discipline required for field logs and conservation records."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "label": "Observation & Documentation",
+      "items": [
+        "Wildlife observation interest",
+        "Field notes",
+        "Record keeping",
+        "Photo documentation"
+      ]
+    },
+    {
+      "label": "Surveying & Mapping",
+      "items": [
+        "Total Station",
+        "GPS/GNSS",
+        "Topographic maps",
+        "Cross-sections"
+      ]
+    },
+    {
+      "label": "Data, Teamwork & Field Readiness",
+      "items": [
+        "Excel",
+        "Data entry",
+        "Accuracy checks",
+        "Teamwork · Safety · Outdoor readiness"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Technical Diploma in Surveying & Roads (2 years)",
+      "school": "Technical Institute of Commerce & Industry — Ibb, Yemen",
+      "year": "2024 — 2025",
+      "note": "92.67% (Excellent) · Surveying, Surveying Instruments, Maps & Drawing, Road Surveying, AutoCAD, Occupational Safety."
+    }
+  ],
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "Native"
+    },
+    {
+      "name": "English",
+      "level": "Basic (A2) — improving"
+    },
+    {
+      "name": "German",
+      "level": "Beginner — committed to reaching B1 before departure"
+    }
+  ],
+  "certifications": [
+    "Survey Engineer Diploma — BIM Masters (40 hrs, 95% Excellent, No. BIM-3226)",
+    "Total Station 20 hrs (97%) · GPS/GNSS 15 hrs (92%) · Field practice 5 hrs (96%)"
+  ],
+  "availability": [
+    "Preferred start: 1 March 2027 · Preferred duration: 12 months",
+    "Date of birth: 3 June 2002 · Nationality: Yemeni",
+    "Currently residing in Saudi Arabia; requires a German volunteer visa and is ready to complete all procedures",
+    "References available upon request"
+  ],
+  "footerNote": "Mohammed Albukhaiti — Application for a Nature Conservation Volunteer Position"
+}

@@ -53,7 +53,10 @@
         : L.present;
     }
     var e = String(it.end || '').trim();
-    if (s && e) return '<bdi dir="ltr">' + window.CV.esc(s) + ' — ' + window.CV.esc(e) + '</bdi>';
+    if (s && e) {
+      var hasAr = /[\u0600-\u06FF]/.test(s + e);
+      return '<bdi' + (hasAr ? '' : ' dir="ltr"') + '>' + window.CV.esc(s) + ' — ' + window.CV.esc(e) + '</bdi>';
+    }
     return window.CV.esc(s || e);
   }
 
@@ -213,7 +216,8 @@
         (p.email ? ' · <bdi dir="ltr">' + esc(p.email) + '</bdi>' : '') + '</span>' +
       '</footer>';
 
-    return '<div class="cv-page tpl-elite' + (lang === 'en' ? ' el-en' : '') + '" dir="' + (lang === 'ar' ? 'rtl' : 'ltr') +
+    var dense = (e && e.compact) ? ' el-dense' : '';
+    return '<div class="cv-page tpl-elite' + (lang === 'en' ? ' el-en' : '') + dense + '" dir="' + (lang === 'ar' ? 'rtl' : 'ltr') +
       '" style="--cv-accent:' + esc(cv.accent || '#1B3A5C') +
       ';--cv-accent2:' + esc(cv.accent2 || '#B4874A') + '">' +
       head + secSummary + secExp + secSkills + secEdu + secProj + secReady + foot +

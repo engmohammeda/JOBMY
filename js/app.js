@@ -76,6 +76,7 @@
 
     var ex = raw.extra && typeof raw.extra === 'object' ? raw.extra : {};
     var def = base.extra;
+    if (typeof ex.compact === 'boolean') def.compact = ex.compact;
     ['mini', 'english', 'intro', 'offerTitle', 'processTitle', 'gridTitle', 'readinessTitle', 'footerNote', 'whatsapp']
       .forEach(function (k) { if (typeof ex[k] === 'string') def[k] = ex[k]; });
     ['highlights', 'offerItems', 'process', 'grid', 'tools', 'readiness'].forEach(function (k) {

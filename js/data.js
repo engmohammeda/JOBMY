@@ -994,7 +994,7 @@
         mini: '', english: '', intro: '', highlights: [],
         offerTitle: '', offerItems: [], processTitle: '', process: [],
         gridTitle: '', grid: [], tools: [], readinessTitle: '', readiness: [],
-        footerNote: '', whatsapp: ''
+        footerNote: '', whatsapp: '', compact: false
       },
       experience: [],
       education: [],

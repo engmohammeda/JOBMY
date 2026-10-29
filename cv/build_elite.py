@@ -151,7 +151,9 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
             dates = f'<bdi>{start} — {L["present"]}</bdi>' if start else L["present"]
         else:
             end = esc(job.get("end", ""))
-            dates = f'<bdi dir="ltr">{start} — {end}</bdi>' if (start and end) else (start or end)
+            has_ar = bool(re.search(r"[\u0600-\u06FF]", start + end))
+            dirattr = '' if (has_ar or not is_ar) else ' dir="ltr"'
+            dates = f'<bdi{dirattr}>{start} — {end}</bdi>' if (start and end) else (start or end)
         bullets = "".join(f"<li>{esc(b)}</li>" for b in job["bullets"])
         place = f'<span class="place">{esc(job["place"])}</span>' if job.get("place") else ""
         exp_blocks.append(f"""
@@ -236,28 +238,28 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
   </script>"""
 
     compact = ""
-    if meta.get("compact"):
+    if meta.get("compact") or (data.get("extra") or {}).get("compact"):
         compact = """
 <style>
-.sheet{padding:7.5mm 15mm 5.5mm;font-size:8.4pt;line-height:1.42}
+.sheet{padding:6.8mm 14.5mm 5mm;font-size:8.2pt;line-height:1.36}
 .head{padding-bottom:2.6mm}
 .name{font-size:25pt!important;letter-spacing:-.4pt}
 .role{font-size:9.4pt!important;margin-top:1mm}
 .meta{font-size:7.6pt!important;gap:1.6mm 5mm;margin-top:2.2mm}
-.sec{margin-top:2.6mm}
+.sec{margin-top:2.3mm}
 .sec-head{margin-bottom:1.9mm;padding-bottom:1.1mm}
 .sec-head h2{font-size:12.4pt}
-.summary{font-size:8.5pt;line-height:1.48}
-.exp{margin-top:2.1mm;padding-bottom:2.1mm}
+.summary{font-size:8.2pt;line-height:1.42}
+.exp{margin-top:1.7mm;padding-bottom:1.7mm}
 .exp-role{font-size:9.9pt}
 .exp-org{font-size:8.3pt;margin-top:.4mm}
 .bullets{margin-top:1.1mm;gap:.2mm}
-.bullets li{font-size:8.25pt;line-height:1.38;padding-inline-start:3.9mm}
-.skills dt,.skills dd{font-size:8.1pt;line-height:1.4;padding-block:.72mm}
-.cols3{gap:4mm}
+.bullets li{font-size:8.1pt;line-height:1.33;padding-inline-start:3.7mm}
+.skills dt,.skills dd{font-size:7.95pt;line-height:1.34;padding-block:.6mm}
+.cols3{gap:3.6mm}
 .col-h{font-size:6.6pt!important;margin-bottom:1.4mm!important}
 .kv b{font-size:8.5pt}
-.kv .sub,.kv .note{font-size:7.6pt}
+.kv .sub,.kv .note{font-size:7.3pt}
 .chip{font-size:7.3pt;padding:.7mm 2mm}
 .ready{font-size:7.9pt;padding:2.2mm 3mm;gap:1.4mm 4mm}
 .foot{font-size:6.9pt;margin-top:2mm;padding-top:1.4mm}
