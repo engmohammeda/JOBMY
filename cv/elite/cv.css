@@ -180,6 +180,7 @@ bdi{ unicode-bidi:isolate }
   font-size:8.05pt; color:var(--body); line-height:1.75;
 }
 .ready span{ display:inline-flex; align-items:center; gap:1.6mm; margin-inline-end:5mm; white-space:nowrap }
+.ready span.wide{ flex-basis:100%; white-space:normal }
 .ready span::before{ content:""; width:1.2mm; height:1.2mm; background:var(--accent); opacity:.5; border-radius:50% }
 
 /* footer */

@@ -212,7 +212,10 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
       </div>
     </section>"""
 
-    ready = "".join(f"<span>{esc(x)}</span>" for x in data.get("availability", []))
+    ready = "".join(
+        f'<span class="{"wide" if len(x) > 95 else ""}">{esc(x)}</span>'
+        for x in data.get("availability", [])
+    )
     ready_html = (f'<section class="sec">{sec_head(L["ready"], "Availability")}'
                   f'<div class="ready">{ready}</div></section>') if ready else ""
 
@@ -288,8 +291,9 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
 .kv .sub{font-size:7.1pt!important}
 .kv .note{font-size:6.7pt!important;line-height:1.25}
 .chip{font-size:6.8pt;padding:.45mm 1.6mm}
-.ready{font-size:7.3pt;padding:1.5mm 2.3mm;gap:.9mm 3.2mm}
-.foot{font-size:6.4pt;margin-top:1.2mm;padding-top:1mm}
+.ready{font-size:7.15pt;padding:1.15mm 2.1mm;gap:.75mm 2.9mm}
+.ready span.wide{flex-basis:100%;white-space:normal!important}
+.foot{font-size:6.4pt;margin-top:.9mm;padding-top:.8mm}
 </style>"""
     return f"""<!doctype html>
 <html lang="{LANG}" dir="{DIR}">

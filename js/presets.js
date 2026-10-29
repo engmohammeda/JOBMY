@@ -35,7 +35,7 @@
 
   var READY = [
     'مقيم في الرياض — البطحاء',
-    '24 سنة',
+    '21 سنة',
     'بدء فوري وورديات المساء',
     'أتحمل ضغط العمل'
   ];
@@ -157,7 +157,7 @@
       readinessTitle: 'الجاهزية',
       readiness: [
         'مقيم في الرياض — البطحاء',
-        '24 سنة',
+        '21 سنة',
         'مباشرة فورية',
         'متحرك داخل الرياض',
         'ورديات مرنة'
@@ -216,7 +216,7 @@
       readinessTitle: 'الجاهزية',
       readiness: [
         'مقيم في الرياض — البطحاء',
-        '24 سنة',
+        '21 سنة',
         'ورديات المساء — بدء فوري',
         'مظهر لائق وأتحمل ضغط العمل'
       ],
@@ -289,7 +289,7 @@
       readinessTitle: 'الجاهزية',
       readiness: [
         'مقيم في الرياض — البطحاء',
-        '24 سنة',
+        '21 سنة',
         'دوام كامل على الموقع — مباشرة فورية',
         'مرونة في الورديات والإجازات ومظهر مرتب'
       ],
@@ -355,7 +355,7 @@
       readinessTitle: 'الجاهزية',
       readiness: [
         'مقيم في الرياض — البطحاء',
-        '24 سنة',
+        '21 سنة',
         'دوام كامل على الموقع — مباشرة فورية',
         'مظهر لائق وأتحمل ضغط العمل'
       ],
@@ -428,7 +428,7 @@
       readinessTitle: 'الجاهزية',
       readiness: [
         'مقيم في الرياض — البطحاء',
-        '24 سنة',
+        '21 سنة',
         'بدء فوري — دوام كامل',
         'ورديات مرنة بما فيها المساء',
         'أتحمل ضغط العمل وأتعلم بسرعة'
@@ -1062,8 +1062,9 @@
       readiness: [
         'Preferred start: 1 March 2027 · Duration: 6 months',
         'Placement sought: Amrum, Germany · German national visa may be required; to be confirmed with the host organisation',
-        'Date of birth: 3 June 2002 · Yemeni national · Currently residing in Riyadh, Saudi Arabia',
-        'References available upon request'
+        'Date of birth: 25 August 2005 · Yemeni national',
+        'Currently residing in Riyadh, Saudi Arabia · References available upon request',
+        'Note: the 2025 school certificate shows 03 June 2002 — a clerical error made at the original registration; a correction has been requested from the issuing authority. The correct date is 25 August 2005.'
       ],
       footerNote: 'Mohammed Albukhaiti — Application for Environmental Volunteer Service, Amrum (Germany)',
       whatsapp: '966566743293'
@@ -1114,8 +1115,8 @@
     ],
     languages: [
       { name: 'Arabic', level: 5, note: 'Native', group: '' },
-      { name: 'English', level: 3, note: 'Intermediate (B1) — improving', group: '' },
-      { name: 'German', level: 1, note: 'Beginner — willing to learn (no previous knowledge)', group: '' }
+      { name: 'English', level: 1, note: 'Beginner (A1–A2) — improving', group: '' },
+      { name: 'German', level: 1, note: 'Beginner — starting now; target A2/B1 before the placement', group: '' }
     ],
     projects: [],
     certifications: [
@@ -1146,8 +1147,9 @@
       readiness: [
         'تاريخ البدء المفضّل: 1 مارس 2027 · المدة المفضّلة: 6 أشهر',
         'مكان التطوّع: جزيرة أمروم، ألمانيا · قد تُشترط تأشيرة وطنية ألمانية، ويُتحقَّق من الأهلية مع الجهة المستضيفة',
-        'تاريخ الميلاد: 3 يونيو 2002 · الجنسية: يمني · مقيم حاليًا في الرياض، السعودية',
-        'المراجع: تُقدَّم عند الطلب'
+        'تاريخ الميلاد: 25 أغسطس 2005 · الجنسية: يمني',
+        'مقيم حاليًا في الرياض، السعودية · المراجع: تُقدَّم عند الطلب',
+        'ملاحظة: تظهر في شهادة الثانوية سنة 2025 تاريخ 03/06/2002 بسبب خطأ كتابي عند التسجيل الأصلي، وقد قُدّم طلب تصحيح للجهة المانحة. التاريخ الصحيح هو 25 أغسطس 2005.'
       ],
       footerNote: 'محمد البخيتي — طلب تطوّع في حماية الطبيعة',
       whatsapp: '966566743293'
@@ -1202,8 +1204,8 @@
     ],
     languages: [
       { name: 'العربية', level: 5, note: 'اللغة الأم', group: '' },
-      { name: 'الإنجليزية', level: 3, note: 'متوسط (B1) — قيد التحسين', group: '' },
-      { name: 'الألمانية', level: 1, note: 'مبتدئ — مستعد لتعلّمها (لا معرفة سابقة)', group: '' }
+      { name: 'الإنجليزية', level: 1, note: 'مبتدئ (A1–A2) — قيد التحسين', group: '' },
+      { name: 'الألمانية', level: 1, note: 'مبتدئ — أبدأ التعلّم الآن · الهدف A2/B1 قبل بدء التطوّع', group: '' }
     ],
     projects: [],
     certifications: [
