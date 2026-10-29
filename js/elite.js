@@ -213,7 +213,7 @@
         (p.email ? ' · <bdi dir="ltr">' + esc(p.email) + '</bdi>' : '') + '</span>' +
       '</footer>';
 
-    return '<div class="cv-page tpl-elite" dir="' + (lang === 'ar' ? 'rtl' : 'ltr') +
+    return '<div class="cv-page tpl-elite' + (lang === 'en' ? ' el-en' : '') + '" dir="' + (lang === 'ar' ? 'rtl' : 'ltr') +
       '" style="--cv-accent:' + esc(cv.accent || '#1B3A5C') +
       ';--cv-accent2:' + esc(cv.accent2 || '#B4874A') + '">' +
       head + secSummary + secExp + secSkills + secEdu + secProj + secReady + foot +

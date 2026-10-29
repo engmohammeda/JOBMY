@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "lang": "en",
+    "updated": "October 2026",
+    "fileBase": "cv-elite-surveyor",
+    "title": "Mohammed Albukhaiti — Land Surveyor",
+    "accent": "#1D3B36",
+    "accent2": "#B7863C",
+    "compact": true
+  },
+  "personal": {
+    "fullName": "Mohammed Albukhaiti",
+    "jobTitle": "Land Surveyor",
+    "jobTitleLine2": "Total Station · GPS/GNSS · Road Surveying",
+    "eyebrow": "Curriculum Vitae",
+    "status": "Available immediately",
+    "phone": "+966 56 674 3293",
+    "email": "Mohammedalbkhty@gmail.com",
+    "city": "Riyadh — Al-Batha, Saudi Arabia",
+    "linkedin": "linkedin.com/in/mohammed-albukhaiti-215a41302",
+    "linkedinUrl": "https://www.linkedin.com/in/mohammed-albukhaiti-215a41302/",
+    "website": "engmohammeda.github.io/portfolio",
+    "websiteUrl": "https://engmohammeda.github.io/portfolio/"
+  },
+  "summary": "Land Surveyor holding a two-year Technical Diploma in Surveying and Roads plus a Survey Engineer Diploma graded 95% (Excellent). Trained on Total Station and GPS/GNSS for topographic surveys, setting out, levelling and traverses, with road surveying and AutoCAD drafting. Precise with coordinates, disciplined in field documentation, ready to join immediately.",
+  "experience": [
+    {
+      "role": "Survey Engineer Trainee",
+      "org": "BIM Masters Center for Training and Qualification",
+      "start": "Jul 2025",
+      "end": "Aug 2025",
+      "current": false,
+      "bullets": [
+        "40 hours of practical training graded 95% (Excellent): Total Station 20 hrs, GPS/GNSS 15 hrs, Total Station field practice 5 hrs.",
+        "Total Station setup, orientation, coordinate stake-out and traversing with closing-error checks; GNSS field collection, data transfer and survey notes."
+      ]
+    },
+    {
+      "role": "Academic Surveying Projects",
+      "org": "Technical Institute — Diploma in Surveying & Roads, Ibb",
+      "start": "2024",
+      "end": "2025",
+      "current": false,
+      "bullets": [
+        "Field surveying: control points, levelling and traverses, topographic maps and cross-sections from collected data.",
+        "Road surveying & design: alignment, longitudinal/cross-sections, earthwork quantities, and structural road design in AutoCAD.",
+        "Graduation project: survey drawings and technical documentation, presented and defended for evaluation."
+      ]
+    },
+    {
+      "role": "Customer Service & Retail Clerk",
+      "org": "Bookshop & Service Centre · Retail Store",
+      "start": "2023",
+      "end": "2026",
+      "current": false,
+      "bullets": [
+        "Customer requests, daily records and Excel reporting with accuracy — disciplines that carry over to site logs."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "label": "Total Station & GPS",
+      "items": [
+        "Station setup",
+        "Stake-out",
+        "Traversing",
+        "GNSS collection"
+      ]
+    },
+    {
+      "label": "Surveying",
+      "items": [
+        "Topographic survey",
+        "Levelling & sections",
+        "Setting out",
+        "As-built"
+      ]
+    },
+    {
+      "label": "Roads & Drafting",
+      "items": [
+        "Road alignment",
+        "Earthwork quantities",
+        "AutoCAD",
+        "Survey drawings"
+      ]
+    },
+    {
+      "label": "Data & Field",
+      "items": [
+        "Data processing",
+        "Excel reporting",
+        "Accuracy checks",
+        "Site safety"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Technical Diploma in Surveying & Roads (2 years)",
+      "school": "Technical Institute of Commerce & Industry — Ibb, Yemen",
+      "year": "2024 — 2025",
+      "note": "Cumulative 92.67% (Excellent) · Surveying, Instruments, Maps & Drawing, Road Surveying, Structural Road Design, AutoCAD."
+    }
+  ],
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "Native"
+    },
+    {
+      "name": "English",
+      "level": "Basic — improving"
+    }
+  ],
+  "certifications": [
+    "Survey Engineer Diploma — BIM Masters (40 hrs, 95% Excellent)",
+    "Total Station 20 hrs (97%) · GPS/GNSS 15 hrs (92%) · Field Practice 5 hrs (96%)",
+    "AutoCAD & Technical Drawing — Diploma coursework"
+  ],
+  "availability": [
+    "Available immediately — full time or shifts",
+    "Riyadh — Al-Batha, ready to travel to sites",
+    "Visit visa — ready to complete procedures"
+  ],
+  "footerNote": "Mohammed Albukhaiti — Land Surveyor · Total Station & GPS Surveying · Riyadh"
+}

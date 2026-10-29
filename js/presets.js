@@ -946,5 +946,93 @@
     ]
   });
 
+  /* ---------------- 13) Land Surveyor — English CV ---------------- */
+  PRESETS.push({
+    name: 'Mohammed Albukhaiti — Land Surveyor (EN)',
+    template: 'elite',
+    accent: '#1D3B36',
+    accent2: '#B7863C',
+    lang: 'en',
+    personal: {
+      fullName: 'Mohammed Albukhaiti',
+      jobTitle: 'Land Surveyor',
+      email: 'Mohammedalbkhty@gmail.com',
+      phone: '+966 56 674 3293',
+      city: 'Riyadh — Al-Batha, Saudi Arabia',
+      website: 'https://engmohammeda.github.io/portfolio/',
+      linkedin: 'https://www.linkedin.com/in/mohammed-albukhaiti-215a41302/',
+      github: '', behance: '', x: '', photo: '',
+      summary: 'Land Surveyor holding a two-year Technical Diploma in Surveying and Roads plus a Survey Engineer Diploma graded 95% (Excellent). Trained on Total Station and GPS/GNSS for topographic surveys, setting out, levelling and traverses, with road surveying and AutoCAD drafting. Precise with coordinates, disciplined in field documentation, ready to join immediately.'
+    },
+    extra: {
+      mini: 'Curriculum Vitae',
+      english: 'Land Surveyor — Total Station, GPS/GNSS & Road Surveying',
+      intro: '',
+      highlights: [], offerTitle: '', offerItems: [],
+      processTitle: '', process: [],
+      gridTitle: '', grid: [],
+      tools: [],
+      readinessTitle: 'Availability',
+      readiness: [
+        'Available immediately — full time or shifts',
+        'Riyadh — Al-Batha, ready to travel to sites',
+        'Visit visa — ready to complete procedures'
+      ],
+      footerNote: 'Mohammed Albukhaiti — Land Surveyor · Total Station & GPS Surveying · Riyadh',
+      whatsapp: '966566743293'
+    },
+    experience: [
+      {
+        role: 'Survey Engineer Trainee', company: 'BIM Masters Center for Training and Qualification',
+        start: 'Jul 2025', end: 'Aug 2025', current: false,
+        description: '40 hours of practical training graded 95% (Excellent): Total Station 20 hrs, GPS/GNSS 15 hrs, Total Station field practice 5 hrs.\nTotal Station setup, orientation, coordinate stake-out and traversing with closing-error checks; GNSS field collection, data transfer and survey notes.'
+      },
+      {
+        role: 'Academic Surveying Projects', company: 'Technical Institute — Diploma in Surveying & Roads, Ibb',
+        start: '2024', end: '2025', current: false,
+        description: 'Field surveying: control points, levelling and traverses, topographic maps and cross-sections from collected data.\nRoad surveying & design: alignment, longitudinal/cross-sections, earthwork quantities, and structural road design in AutoCAD.\nGraduation project: survey drawings and technical documentation, presented and defended for evaluation.'
+      },
+      {
+        role: 'Customer Service & Retail Clerk', company: 'Bookshop & Service Centre · Retail Store',
+        start: '2023', end: '2026', current: false,
+        description: 'Customer requests, daily records and Excel reporting with accuracy — disciplines that carry over to site logs.'
+      }
+    ],
+    education: [{
+      degree: 'Technical Diploma in Surveying & Roads (2 years)',
+      school: 'Technical Institute of Commerce & Industry — Ibb, Yemen',
+      start: '', end: '2024 — 2025', current: false,
+      note: 'Cumulative 92.67% (Excellent) · Surveying, Instruments, Maps & Drawing, Road Surveying, Structural Road Design, AutoCAD.'
+    }],
+    skills: [
+      { name: 'Station setup', level: 5, group: 'Total Station & GPS' },
+      { name: 'Stake-out', level: 4, group: 'Total Station & GPS' },
+      { name: 'Traversing', level: 4, group: 'Total Station & GPS' },
+      { name: 'GNSS collection', level: 4, group: 'Total Station & GPS' },
+      { name: 'Topographic survey', level: 4, group: 'Surveying' },
+      { name: 'Levelling & sections', level: 4, group: 'Surveying' },
+      { name: 'Setting out', level: 4, group: 'Surveying' },
+      { name: 'As-built', level: 4, group: 'Surveying' },
+      { name: 'Road alignment', level: 4, group: 'Roads & Drafting' },
+      { name: 'Earthwork quantities', level: 4, group: 'Roads & Drafting' },
+      { name: 'AutoCAD', level: 4, group: 'Roads & Drafting' },
+      { name: 'Survey drawings', level: 4, group: 'Roads & Drafting' },
+      { name: 'Data processing', level: 4, group: 'Data & Field' },
+      { name: 'Excel reporting', level: 4, group: 'Data & Field' },
+      { name: 'Accuracy checks', level: 5, group: 'Data & Field' },
+      { name: 'Site safety', level: 4, group: 'Data & Field' }
+    ],
+    languages: [
+      { name: 'Arabic', level: 5, note: 'Native', group: '' },
+      { name: 'English', level: 2, note: 'Basic — improving', group: '' }
+    ],
+    projects: [],
+    certifications: [
+      { name: 'Survey Engineer Diploma — BIM Masters (40 hrs, 95% Excellent)', issuer: '', year: '' },
+      { name: 'Total Station 20 hrs (97%) · GPS/GNSS 15 hrs (92%) · Field Practice 5 hrs (96%)', issuer: '', year: '' },
+      { name: 'AutoCAD & Technical Drawing — Diploma coursework', issuer: '', year: '' }
+    ]
+  });
+
   window.CV_PRESETS = PRESETS;
 })();

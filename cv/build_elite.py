@@ -27,6 +27,7 @@ ROOT = os.path.dirname(HERE)
 FONT_DIR = os.path.join(ROOT, "fonts", "plex")
 DATA_PATH = os.path.join(HERE, "elite", "data.json")   # يُغيَّر عبر --data
 BASE_NAME = "cv-elite"                                  # يُغيَّر عبر --out
+LANG = "ar"                                             # يُغيَّر عبر --lang=en
 CSS_PATH = os.path.join(HERE, "elite", "cv.css")          # ورقة السيرة المستقلة
 TPL_CSS_PATH = os.path.join(HERE, "elite", "template.css")  # نفس القالب داخل التطبيق
 OUT = HERE
@@ -93,7 +94,24 @@ def ico(name: str) -> str:
 # --------------------------------------------------------------------------
 # HTML
 # --------------------------------------------------------------------------
+LBL = {
+    "ar": dict(profile="الملخص المهني", experience="الخبرات العملية", skills="المهارات",
+               more="التعليم واللغات والدورات", edu="المؤهل العلمي", langs="اللغات",
+               certs="الدورات والشهادات", ready="الجاهزية", present="حتى الآن",
+               print="طباعة / حفظ PDF", edit="تفعيل التعديل", done="إنهاء التعديل",
+               toolbar="أدوات الملف", name_idx="ar"),
+    "en": dict(profile="Professional Summary", experience="Professional Experience", skills="Key Skills",
+               more="Education, Languages & Certifications", edu="Education", langs="Languages",
+               certs="Certifications", ready="Availability", present="Present",
+               print="Print / Save as PDF", edit="Enable editing", done="Finish editing",
+               toolbar="Document tools", name_idx="en"),
+}
+
+
 def build_html(data: dict, embed_fonts: bool = True) -> str:
+    L = LBL.get(LANG, LBL["ar"])
+    is_ar = LANG != "en"
+    DIR = "rtl" if is_ar else "ltr"
     p = data["personal"]
     meta = data["meta"]
     css = open(CSS_PATH, encoding="utf-8").read()
@@ -115,12 +133,13 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
 
     def sec_head(title, en):
         seq[0] += 1
+        main, sub = (title, en) if is_ar else (en, title)
         return (f'<div class="sec-head"><span class="sec-num">{seq[0]:02d}</span>'
-                f'<h2>{title}</h2><span class="sec-en">{en}</span></div>')
+                f'<h2>{main}</h2><span class="sec-en">{sub}</span></div>')
 
     summary = f"""
     <section class="sec">
-      {sec_head("الملخص المهني", "Profile")}
+      {sec_head(L["profile"], "Profile")}
       <p class="summary">{esc(data["summary"])}</p>
     </section>"""
 
@@ -129,7 +148,7 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
     for job in data["experience"]:
         start = esc(job.get("start", ""))
         if job.get("current"):
-            dates = f'<bdi>{start} — حتى الآن</bdi>' if start else "حتى الآن"
+            dates = f'<bdi>{start} — {L["present"]}</bdi>' if start else L["present"]
         else:
             end = esc(job.get("end", ""))
             dates = f'<bdi dir="ltr">{start} — {end}</bdi>' if (start and end) else (start or end)
@@ -146,7 +165,7 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
       </article>""")
     experience = f"""
     <section class="sec">
-      {sec_head("الخبرات العملية", "Experience")}
+      {sec_head(L["experience"], "Experience")}
       {"".join(exp_blocks)}
     </section>"""
 
@@ -157,7 +176,7 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
         rows.append(f"<dt>{esc(grp['label'])}</dt><dd>{items}</dd>")
     skills = f"""
     <section class="sec">
-      {sec_head("المهارات", "Skills")}
+      {sec_head(L["skills"], "Skills")}
       <dl class="skills">{"".join(rows)}</dl>
     </section>"""
 
@@ -179,16 +198,16 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
 
     cols = f"""
     <section class="sec">
-      {sec_head("التعليم واللغات والدورات", "Education &amp; more")}
+      {sec_head(L["more"], "Education &amp; more")}
       <div class="cols3">
-        <div><p class="col-h">المؤهل العلمي</p>{edu_html}</div>
-        <div><p class="col-h">اللغات</p>{langs}</div>
-        <div><p class="col-h">الدورات والشهادات</p><div class="chips">{certs}</div></div>
+        <div><p class="col-h">{L["edu"]}</p>{edu_html}</div>
+        <div><p class="col-h">{L["langs"]}</p>{langs}</div>
+        <div><p class="col-h">{L["certs"]}</p><div class="chips">{certs}</div></div>
       </div>
     </section>"""
 
     ready = "".join(f"<span>{esc(x)}</span>" for x in data.get("availability", []))
-    ready_html = (f'<section class="sec">{sec_head("الجاهزية", "Availability")}'
+    ready_html = (f'<section class="sec">{sec_head(L["ready"], "Availability")}'
                   f'<div class="ready">{ready}</div></section>') if ready else ""
 
     footer = f"""
@@ -198,9 +217,9 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
     </footer>"""
 
     toolbar = """
-  <div class="toolbar" role="toolbar" aria-label="أدوات الملف">
-    <button type="button" class="primary" onclick="window.print()">طباعة / حفظ PDF</button>
-    <button type="button" id="editBtn">تفعيل التعديل</button>
+  <div class="toolbar" role="toolbar" aria-label="{L['toolbar']}">
+    <button type="button" class="primary" onclick="window.print()">{L['print']}</button>
+    <button type="button" id="editBtn">{L['edit']}</button>
   </div>
   <script>
     (function () {
@@ -211,13 +230,40 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
         on = !on;
         sheet.setAttribute('contenteditable', on ? 'true' : 'false');
         sheet.style.outline = on ? '2px dashed rgba(27,58,92,.35)' : 'none';
-        btn.textContent = on ? 'إنهاء التعديل' : 'تفعيل التعديل';
+        btn.textContent = on ? '{L['done']}' : '{L['edit']}';
       });
     })();
   </script>"""
 
+    compact = ""
+    if meta.get("compact"):
+        compact = """
+<style>
+.sheet{padding:7.5mm 15mm 5.5mm;font-size:8.4pt;line-height:1.42}
+.head{padding-bottom:2.6mm}
+.name{font-size:25pt!important;letter-spacing:-.4pt}
+.role{font-size:9.4pt!important;margin-top:1mm}
+.meta{font-size:7.6pt!important;gap:1.6mm 5mm;margin-top:2.2mm}
+.sec{margin-top:2.6mm}
+.sec-head{margin-bottom:1.9mm;padding-bottom:1.1mm}
+.sec-head h2{font-size:12.4pt}
+.summary{font-size:8.5pt;line-height:1.48}
+.exp{margin-top:2.1mm;padding-bottom:2.1mm}
+.exp-role{font-size:9.9pt}
+.exp-org{font-size:8.3pt;margin-top:.4mm}
+.bullets{margin-top:1.1mm;gap:.2mm}
+.bullets li{font-size:8.25pt;line-height:1.38;padding-inline-start:3.9mm}
+.skills dt,.skills dd{font-size:8.1pt;line-height:1.4;padding-block:.72mm}
+.cols3{gap:4mm}
+.col-h{font-size:6.6pt!important;margin-bottom:1.4mm!important}
+.kv b{font-size:8.5pt}
+.kv .sub,.kv .note{font-size:7.6pt}
+.chip{font-size:7.3pt;padding:.7mm 2mm}
+.ready{font-size:7.9pt;padding:2.2mm 3mm;gap:1.4mm 4mm}
+.foot{font-size:6.9pt;margin-top:2mm;padding-top:1.4mm}
+</style>"""
     return f"""<!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="{LANG}" dir="{DIR}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -228,7 +274,7 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
 <style>
 :root{{--accent:{accent};--accent2:{accent2}}}
 {css}
-</style>
+</style>{compact}
 </head>
 <body>
 <main class="sheet">
@@ -339,7 +385,12 @@ def save_docx() -> str:
     sec.bottom_margin = Cm(1.3)
     sec.left_margin = Cm(1.7)
     sec.right_margin = Cm(1.7)
-    sec._sectPr.append(OxmlElement("w:bidi"))
+    if LANG == "en":
+        par0 = sec._sectPr.find(qn("w:bidi"))
+        if par0 is not None:
+            par0.set(qn("w:val"), "0")
+    else:
+        sec._sectPr.append(OxmlElement("w:bidi"))
 
     # ---- default style
     style = doc.styles["Normal"]
@@ -358,7 +409,13 @@ def save_docx() -> str:
     style.paragraph_format.space_after = Pt(0)
     style.paragraph_format.line_spacing = 1.28
 
-    def para(space_before=0, space_after=0, align=WD_ALIGN_PARAGRAPH.RIGHT, line=1.28, keep=False, rtl_par=True):
+    DEF_ALIGN = WD_ALIGN_PARAGRAPH.RIGHT if LANG != "en" else WD_ALIGN_PARAGRAPH.LEFT
+
+    def para(space_before=0, space_after=0, align=None, line=1.28, keep=False, rtl_par=None):
+        if align is None:
+            align = DEF_ALIGN
+        if rtl_par is None:
+            rtl_par = LANG != "en"
         par = doc.add_paragraph()
         fmt = par.paragraph_format
         fmt.space_before = Pt(space_before)
@@ -386,7 +443,7 @@ def save_docx() -> str:
             rpr.append(rf)
         for attr in ("w:ascii", "w:hAnsi", "w:cs"):
             rf.set(qn(attr), font)
-        if ltr:
+        if ltr or LANG == "en":
             mark = OxmlElement("w:rtl")
             mark.set(qn("w:val"), "0")
             rpr.append(mark)
@@ -411,8 +468,9 @@ def save_docx() -> str:
 
     def section_title(ar, en):
         par = para(space_before=14, space_after=6, keep=True)
-        run(par, ar, size=12, bold=True, color=ink)
-        run(par, "   " + en.upper(), size=6.5, color=muted, spacing=1.6)
+        primary, secondary = (ar, en.upper()) if LANG != "en" else (en, ar)
+        run(par, primary, size=12, bold=True, color=ink)
+        run(par, "   " + secondary.upper(), size=6.5, color=muted, spacing=1.6)
         bottom_border(par)
         return par
 
@@ -502,7 +560,7 @@ def save_docx() -> str:
 
 # --------------------------------------------------------------------------
 def main() -> None:
-    global DATA_PATH, BASE_NAME
+    global DATA_PATH, BASE_NAME, LANG
     argv = sys.argv[1:]
     todo = {a for a in argv if a.startswith("--") and "=" not in a}
     for a in argv:
@@ -510,6 +568,8 @@ def main() -> None:
             DATA_PATH = os.path.abspath(a.split("=", 1)[1])
         elif a.startswith("--out="):
             BASE_NAME = a.split("=", 1)[1]
+        elif a.startswith("--lang="):
+            LANG = a.split("=", 1)[1].strip().lower()
     if not todo:
         todo = {"--html", "--pdf", "--docx"}
         if BASE_NAME == "cv-elite":
