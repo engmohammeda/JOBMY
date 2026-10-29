@@ -241,7 +241,7 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
     if meta.get("compact") or (data.get("extra") or {}).get("compact"):
         compact = """
 <style>
-.sheet{padding:6.8mm 14.5mm 5mm;font-size:8.2pt;line-height:1.36}
+.sheet{padding:6.2mm 14mm 4.6mm;font-size:8.05pt;line-height:1.32}
 .head{padding-bottom:2.6mm}
 .name{font-size:25pt!important;letter-spacing:-.4pt}
 .role{font-size:9.4pt!important;margin-top:1mm}
@@ -249,17 +249,17 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
 .sec{margin-top:2.3mm}
 .sec-head{margin-bottom:1.9mm;padding-bottom:1.1mm}
 .sec-head h2{font-size:12.4pt}
-.summary{font-size:8.2pt;line-height:1.42}
-.exp{margin-top:1.7mm;padding-bottom:1.7mm}
+.summary{font-size:8.05pt;line-height:1.37}
+.exp{margin-top:1.45mm;padding-bottom:1.45mm}
 .exp-role{font-size:9.9pt}
 .exp-org{font-size:8.3pt;margin-top:.4mm}
 .bullets{margin-top:1.1mm;gap:.2mm}
-.bullets li{font-size:8.1pt;line-height:1.33;padding-inline-start:3.7mm}
+.bullets li{font-size:7.95pt;line-height:1.29;padding-inline-start:3.6mm}
 .skills dt,.skills dd{font-size:7.95pt;line-height:1.34;padding-block:.6mm}
 .cols3{gap:3.6mm}
 .col-h{font-size:6.6pt!important;margin-bottom:1.4mm!important}
 .kv b{font-size:8.5pt}
-.kv .sub,.kv .note{font-size:7.3pt}
+.kv .sub,.kv .note{font-size:7.05pt;line-height:1.28}
 .chip{font-size:7.3pt;padding:.7mm 2mm}
 .ready{font-size:7.9pt;padding:2.2mm 3mm;gap:1.4mm 4mm}
 .foot{font-size:6.9pt;margin-top:2mm;padding-top:1.4mm}

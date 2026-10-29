@@ -1002,7 +1002,7 @@
       degree: 'Technical Diploma in Surveying & Roads (2 years)',
       school: 'Technical Institute of Commerce & Industry — Ibb, Yemen',
       start: '', end: '2024 — 2025', current: false,
-      note: 'Cumulative 92.67% (Excellent) · Surveying, Instruments, Maps & Drawing, Road Surveying, Structural Road Design, AutoCAD.'
+      note: 'Cumulative 86.13% (Very Good) · 92.67% in ministry-examined subjects · Surveying 1-3, Surveying Instruments, Maps & Drawing, Road Surveying & Design, Bridges & Culverts, Traffic Engineering, Soil & Materials Lab, AutoCAD, Occupational Health & Safety.'
     }],
     skills: [
       { name: 'Station setup', level: 5, group: 'Total Station & GPS' },
@@ -1050,7 +1050,7 @@
       website: 'https://engmohammeda.github.io/portfolio/',
       linkedin: 'https://www.linkedin.com/in/mohammed-albukhaiti-215a41302/',
       github: '', behance: '', x: '', photo: '',
-      summary: 'Motivated applicant with a technical background in surveying: a two-year Technical Diploma in Surveying and Roads (92.67%, Excellent) and a 40-hour Survey Engineer Diploma graded 95% (Excellent). Trained in field data collection with Total Station and GPS/GNSS, topographic mapping and accurate documentation — skills that carry directly into wildlife observation, habitat mapping and conservation records. Ready for outdoor fieldwork, reliable in a team, and committed to learning German before the placement.'
+      summary: 'Motivated applicant with a technical background in surveying: a two-year Technical Diploma in Surveying and Roads (86.13% cumulative, Very Good) and a 40-hour Survey Engineer Diploma graded 95% (Excellent). Trained in field data collection with Total Station and GPS/GNSS, topographic mapping and accurate documentation — skills that carry directly into wildlife observation, habitat mapping and conservation records. Ready for outdoor fieldwork, reliable in a team, and committed to learning German before the placement.'
     },
     extra: {
       mini: 'Curriculum Vitae',
@@ -1092,7 +1092,7 @@
       degree: 'Technical Diploma in Surveying & Roads (2 years)',
       school: 'Technical Institute of Commerce & Industry — Ibb, Yemen',
       start: '', end: '2024 — 2025', current: false,
-      note: '92.67% (Excellent) · Surveying, Surveying Instruments, Maps & Drawing, Road Surveying, AutoCAD, Occupational Safety.'
+      note: 'Cumulative 86.13% (Very Good) · 92.67% in ministry-examined subjects · Surveying 1-3, Surveying Instruments, Maps & Drawing, Road Surveying & Design, Bridges & Culverts, Traffic Engineering, Soil & Materials Lab, AutoCAD, Occupational Health & Safety.'
     }],
     skills: [
       { name: 'Wildlife observation interest', level: 4, group: 'Observation & Documentation' },
@@ -1106,7 +1106,7 @@
       { name: 'Excel', level: 4, group: 'Data, Teamwork & Field Readiness' },
       { name: 'Data entry', level: 5, group: 'Data, Teamwork & Field Readiness' },
       { name: 'Accuracy checks', level: 5, group: 'Data, Teamwork & Field Readiness' },
-      { name: 'Teamwork · Safety · Outdoor readiness', level: 5, group: 'Data, Teamwork & Field Readiness' }
+      { name: 'Occupational health & safety', level: 4, group: 'Data, Teamwork & Field Readiness' }
     ],
     languages: [
       { name: 'Arabic', level: 5, note: 'Native', group: '' },
@@ -1130,7 +1130,7 @@
     personal: Object.assign({}, CONTACT, {
       fullName: 'محمد البخيتي علي البخيتي',
       jobTitle: 'متقدّم — برنامج تطوّع في حماية الطبيعة',
-      summary: 'متقدّم مُجدّ ومسؤول، بخلفية تقنية في المساحة: دبلوم تقني في المساحة والطرق لمدة سنتين (92.67% — ممتاز)، ودبلوم مساح هندسي لمدة 40 ساعة بتقدير 95% (ممتاز). تدرّبت على جمع البيانات الميدانية بأجهزة المحطة الشاملة وGPS/GNSS، وعلى إعداد الخرائط الطبوغرافية وتوثيق الملاحظات بدقة، وهي مهارات تنتقل مباشرة إلى مراقبة الحياة الفطرية ورسم الموائل وسجلات حفظ الطبيعة. مستعدّ للعمل الميداني الخارجي، وموثوق في العمل الجماعي، وملتزم بتعلّم الألمانية قبل بدء البرنامج.'
+      summary: 'متقدّم مُجدّ ومسؤول، بخلفية تقنية في المساحة: دبلوم تقني في المساحة والطرق لمدة سنتين (معدل تراكمي 86.13% — جيد جدًا)، ودبلوم مساح هندسي لمدة 40 ساعة بتقدير 95% (ممتاز). تدرّبت على جمع البيانات الميدانية بأجهزة المحطة الشاملة وGPS/GNSS، وعلى إعداد الخرائط الطبوغرافية وتوثيق الملاحظات بدقة، وهي مهارات تنتقل مباشرة إلى مراقبة الحياة الفطرية ورسم الموائل وسجلات حفظ الطبيعة. مستعدّ للعمل الميداني الخارجي، وموثوق في العمل الجماعي، وملتزم بتعلّم الألمانية قبل بدء البرنامج.'
     }),
     extra: {
       mini: 'سيرة ذاتية',
@@ -1172,7 +1172,7 @@
       degree: 'دبلوم تقني في المساحة والطرق (سنتان)',
       school: 'المعهد التقني للتجارة والصناعة — إب، اليمن',
       start: '', end: '2024 — 2025', current: false,
-      note: '92.67% (ممتاز) · المساحة، أجهزة المساحة، الخرائط والرسم، مساحة الطرق، التصميم الإنشائي للطرق، AutoCAD، السلامة المهنية.'
+      note: 'معدل تراكمي 86.13% (جيد جدًا) · 92.67% في المواد الوزارية · المساحة 1–3، أجهزة المساحة، الخرائط والرسم، مساحة وتصميم الطرق، الجسور والعبارات، هندسة المرور، مختبر التربة والمواد، AutoCAD، السلامة والصحة المهنية.'
     }],
     skills: [
       { name: 'اهتمام بمراقبة الحياة الفطرية', level: 4, group: 'الملاحظة والتوثيق' },
@@ -1189,7 +1189,7 @@
       { name: 'Word', level: 5, group: 'البيانات والحاسب' },
       { name: 'العمل الجماعي', level: 5, group: 'الفريق والجاهزية الميدانية' },
       { name: 'الالتزام بالمواعيد', level: 5, group: 'الفريق والجاهزية الميدانية' },
-      { name: 'إتباع تعليمات السلامة', level: 4, group: 'الفريق والجاهزية الميدانية' },
+      { name: 'السلامة والصحة المهنية', level: 4, group: 'الفريق والجاهزية الميدانية' },
       { name: 'الجاهزية للعمل الخارجي', level: 5, group: 'الفريق والجاهزية الميدانية' }
     ],
     languages: [
