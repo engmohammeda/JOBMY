@@ -163,6 +163,31 @@
     return changed;
   }
 
+  /* ------------------- ترحيل التواريخ الوظيفية -------------------
+     - لا توجد وظيفة «حالية»: كل الخبرات منتهية بتاريخ محدد.
+     - أي وظيفة بلا تاريخ انتهاء تُغلق تلقائيًا (2025 → 2026، 2023 → 2025).
+     تُطبَّق على سير محمد البخيتي فقط، وآمنة للتكرار. */
+  function closeOpenJobs(cvs) {
+    var changed = false;
+    (cvs || []).forEach(function (cv) {
+      if (!cv || !cv.personal) return;
+      if (String(cv.personal.fullName || '').indexOf('البخيتي') === -1) return;
+      (cv.experience || []).forEach(function (x) {
+        if (!x) return;
+        var start = String(x.start || '').trim();
+        if (!start) return;                       /* عمل حر بلا تواريخ — يُترك */
+        var end = String(x.end || '').trim();
+        if (x.current || !end) {
+          var y = /^\d{4}$/.test(start) ? start : '2025';
+          var newEnd = y === '2025' ? '2026' : (y === '2023' ? '2025' : '2026');
+          if (x.current) { x.current = false; changed = true; }
+          if (!end || end === 'حتى الآن') { x.end = newEnd; changed = true; }
+        }
+      });
+    });
+    return changed;
+  }
+
   function saveNow() {
     try {
       localStorage.setItem(STORE, JSON.stringify(state));
@@ -1448,6 +1473,7 @@
     state = loadState();
     importPresets();
     if (migrateLocations(state.cvs)) saveNow();
+    if (closeOpenJobs(state.cvs)) saveNow();
     applyTheme(state.ui.theme);
     applyI18n();
     renderHome();
