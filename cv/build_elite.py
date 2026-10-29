@@ -25,12 +25,12 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 FONT_DIR = os.path.join(ROOT, "fonts", "plex")
-DATA_PATH = os.path.join(HERE, "elite", "data.json")   # يُغيَّر عبر --data
+DATA_PATH = os.path.join(HERE, "بيانات", "عام-النخبة.json")   # يُغيَّر عبر --data
 BASE_NAME = "cv-elite"                                  # يُغيَّر عبر --out
 LANG = "ar"                                             # يُغيَّر عبر --lang=en
 CSS_PATH = os.path.join(HERE, "elite", "cv.css")          # ورقة السيرة المستقلة
 TPL_CSS_PATH = os.path.join(HERE, "elite", "template.css")  # نفس القالب داخل التطبيق
-OUT = HERE
+OUT = os.path.join(HERE, "سير")   # يُغيَّر عبر --out=<مجلد/اسم>
 
 # --------------------------------------------------------------------------
 # helpers
@@ -330,10 +330,18 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
 """
 
 
+def _outpath(ext: str) -> str:
+    base = BASE_NAME if os.path.isabs(BASE_NAME) else os.path.join(OUT, BASE_NAME)
+    d = os.path.dirname(base)
+    if d:
+        os.makedirs(d, exist_ok=True)
+    return base + ext
+
+
 def save_html() -> str:
     data = load_data()
     html = build_html(data)
-    path = os.path.join(OUT, BASE_NAME + ".html")
+    path = _outpath(".html")
     with open(path, "w", encoding="utf-8") as fh:
         fh.write(html)
     return path
@@ -366,7 +374,7 @@ def embed_into_app() -> None:
 # --------------------------------------------------------------------------
 def save_pdf() -> str:
     html_path = save_html()
-    pdf_path = os.path.join(OUT, BASE_NAME + ".pdf")
+    pdf_path = _outpath(".pdf")
     try:
         from playwright.sync_api import sync_playwright
     except ImportError:  # pragma: no cover
@@ -589,7 +597,7 @@ def save_docx() -> str:
     par = para(space_after=0)
     run(par, "\u200e" + p["phone"] + " · " + p["email"] + "\u200e", size=7.6, color=muted, ltr=True)
 
-    path = os.path.join(OUT, BASE_NAME + ".docx")
+    path = _outpath(".docx")
     doc.save(path)
     return path
 
