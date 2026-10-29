@@ -183,14 +183,18 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
     </section>"""
 
     # ---- education / languages / certifications
-    edu = data["education"][0]
-    edu_html = f'<p class="kv"><b>{esc(edu["degree"])}</b>'
-    if edu.get("school"):
-        edu_html += f'<span class="sub">{esc(edu["school"])}</span>'
-    edu_html += f'<span class="sub">{esc(edu["year"])}</span>'
-    if edu.get("note"):
-        edu_html += f'<span class="note">{esc(edu["note"])}</span>'
-    edu_html += "</p>"
+    edu_parts = []
+    for edu in data["education"]:
+        h = f'<p class="kv"><b>{esc(edu["degree"])}</b>'
+        if edu.get("school"):
+            h += f'<span class="sub">{esc(edu["school"])}</span>'
+        if edu.get("year"):
+            h += f'<span class="sub">{esc(edu["year"])}</span>'
+        if edu.get("note"):
+            h += f'<span class="note">{esc(edu["note"])}</span>'
+        h += "</p>"
+        edu_parts.append(h)
+    edu_html = "".join(edu_parts)
 
     langs = "".join(
         f'<p class="kv"><b>{esc(l["name"])}</b><span class="sub">{esc(l["level"])}</span></p>'
@@ -263,6 +267,29 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
 .chip{font-size:7.3pt;padding:.7mm 2mm}
 .ready{font-size:7.9pt;padding:2.2mm 3mm;gap:1.4mm 4mm}
 .foot{font-size:6.9pt;margin-top:2mm;padding-top:1.4mm}
+</style>"""
+        if len(data.get("education", [])) > 1:
+            compact += """
+<style>
+.sheet{padding:5.8mm 13.5mm 4.4mm;font-size:7.85pt;line-height:1.3}
+.name{font-size:20pt!important}
+.role{font-size:8.8pt!important;margin-top:.7mm}
+.meta{font-size:7pt!important;gap:1.1mm 3.8mm;margin-top:1.5mm}
+.sec{margin-top:2mm}
+.sec-head{margin-bottom:1.2mm;padding-bottom:.8mm}
+.sec-head h2{font-size:11pt!important}
+.summary{font-size:7.85pt;line-height:1.33}
+.exp{margin-top:1.3mm;padding-bottom:1.3mm}
+.exp-role{font-size:9pt!important}
+.exp-org{font-size:7.7pt!important}
+.bullets li{font-size:7.75pt!important;line-height:1.26;padding-inline-start:3.5mm}
+.skills dt,.skills dd{font-size:7.7pt!important;line-height:1.28;padding-block:.5mm}
+.kv b{font-size:8.1pt}
+.kv .sub{font-size:7.1pt!important}
+.kv .note{font-size:6.7pt!important;line-height:1.25}
+.chip{font-size:6.8pt;padding:.45mm 1.6mm}
+.ready{font-size:7.3pt;padding:1.5mm 2.3mm;gap:.9mm 3.2mm}
+.foot{font-size:6.4pt;margin-top:1.2mm;padding-top:1mm}
 </style>"""
     return f"""<!doctype html>
 <html lang="{LANG}" dir="{DIR}">
@@ -526,13 +553,16 @@ def save_docx() -> str:
 
     # ---- education / languages / certifications (single flow, clean)
     section_title("التعليم واللغات والدورات", "Education & more")
-    edu = data["education"][0]
-    par = para(space_after=1)
-    run(par, edu["degree"], size=9.6, bold=True, color=ink)
-    run(par, "   \u200e" + edu["year"] + "\u200e", size=8.2, color=muted, ltr=True)
-    if edu.get("note"):
-        par = para(space_after=3)
-        run(par, edu["note"], size=8.8, color=muted)
+    for _i, edu in enumerate(data["education"]):
+        par = para(space_after=1)
+        run(par, edu["degree"], size=9.6, bold=True, color=ink)
+        if edu.get("year"):
+            run(par, "   \u200e" + edu["year"] + "\u200e", size=8.2, color=muted, ltr=True)
+        if edu.get("school"):
+            run(par, "   " + edu["school"], size=8.4, color=muted)
+        if edu.get("note"):
+            par = para(space_after=3 if _i == len(data["education"]) - 1 else 1)
+            run(par, edu["note"], size=8.8, color=muted)
     par = para(space_after=1)
     run(par, "اللغات: ", size=9.0, bold=True, color=ink)
     run(par, "  ·  ".join(f'{l["name"]} — {l["level"]}' for l in data["languages"]), size=9.0)

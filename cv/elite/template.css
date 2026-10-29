@@ -188,3 +188,15 @@
 .tpl-elite.el-dense .el-chip{ font-size:7pt !important; padding:.5mm 1.7mm !important; line-height:1.3 !important }
 .tpl-elite.el-dense .el-ready{ font-size:7.55pt !important; padding:1.7mm 2.5mm !important; gap:1mm 3.4mm !important }
 .tpl-elite.el-dense .el-foot{ font-size:6.6pt !important; margin-top:1.4mm !important; padding-top:1.1mm !important }
+
+/* English CVs with two education entries need a little more room */
+.tpl-elite.el-en.el-dense{ font-size:8pt !important; line-height:1.34 !important; padding:5.6mm 13.5mm 4.2mm !important }
+.tpl-elite.el-en.el-dense .el-name{ font-size:20pt !important }
+.tpl-elite.el-en.el-dense .el-sec{ margin-top:1.9mm !important }
+.tpl-elite.el-en.el-dense .el-exp{ margin-top:1.3mm !important; padding-bottom:1.3mm !important }
+.tpl-elite.el-en.el-dense .el-bullets li{ font-size:7.75pt !important; line-height:1.26 !important }
+.tpl-elite.el-en.el-dense .el-skills dt,
+.tpl-elite.el-en.el-dense .el-skills dd{ font-size:7.7pt !important; line-height:1.28 !important; padding-block:.45mm !important }
+.tpl-elite.el-en.el-dense .el-kv{ font-size:7.9pt !important; line-height:1.3 !important; margin-bottom:.6mm !important }
+.tpl-elite.el-en.el-dense .el-sub{ font-size:7.1pt !important }
+.tpl-elite.el-en.el-dense .el-ready{ font-size:7.3pt !important; padding:1.4mm 2.2mm !important }

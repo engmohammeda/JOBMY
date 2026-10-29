@@ -1036,21 +1036,21 @@
 
   /* ---------------- 14) Nature Conservation Volunteer — EN ---------------- */
   PRESETS.push({
-    name: 'Mohammed Albukhaiti — Nature Conservation Volunteer (EN)',
+    name: 'Mohammed Albukhaiti — Environmental Volunteer, Amrum (EN)',
     template: 'elite',
     accent: '#1E4436',
     accent2: '#A9812F',
     lang: 'en',
     personal: {
       fullName: 'Mohammed Albukhaiti Ali Albukhaiti',
-      jobTitle: 'Applicant — Nature Conservation Volunteer Programme',
+      jobTitle: 'Applicant — Environmental Volunteer Service, Amrum (Germany)',
       email: 'Mohammedalbkhty@gmail.com',
       phone: '+966 56 674 3293',
       city: 'Riyadh, Saudi Arabia · Yemeni national',
       website: 'https://engmohammeda.github.io/portfolio/',
       linkedin: 'https://www.linkedin.com/in/mohammed-albukhaiti-215a41302/',
       github: '', behance: '', x: '', photo: '',
-      summary: 'Motivated applicant with a technical background in surveying: a two-year Technical Diploma in Surveying and Roads (86.13% cumulative, Very Good) and a 40-hour Survey Engineer Diploma graded 95% (Excellent). Trained in field data collection with Total Station and GPS/GNSS, topographic mapping and accurate documentation — skills that carry directly into wildlife observation, habitat mapping and conservation records. Ready for outdoor fieldwork, reliable in a team, and committed to learning German before the placement.'
+      summary: 'Motivated and adaptable applicant seeking a six-month environmental volunteer placement on Amrum, Germany, starting 1 March 2027. Background: General Secondary Education (Scientific Section, 2025), a two-year Technical Diploma in Surveying and Roads (86.13% cumulative, Very Good) and a 40-hour Survey Engineer Diploma graded 95% (Excellent). Trained in field data collection with Total Station and GPS/GNSS, topographic mapping and accurate documentation; working knowledge of AutoCAD, Google Earth, Microsoft Office and AI research tools — all directly applicable to wildlife observation, habitat mapping and conservation records. Keen to learn German and contribute responsibly to an international team.'
     },
     extra: {
       mini: 'Curriculum Vitae',
@@ -1060,12 +1060,12 @@
       processTitle: '', process: [], gridTitle: '', grid: [], tools: [],
       readinessTitle: 'Availability',
       readiness: [
-        'Preferred start: 1 March 2027 · Preferred duration: 12 months',
-        'Date of birth: 3 June 2002 · Nationality: Yemeni',
-        'Currently residing in Saudi Arabia; requires a German volunteer visa and is ready to complete all procedures',
+        'Preferred start: 1 March 2027 · Duration: 6 months',
+        'Placement sought: Amrum, Germany · German national visa may be required; to be confirmed with the host organisation',
+        'Date of birth: 3 June 2002 · Yemeni national · Currently residing in Riyadh, Saudi Arabia',
         'References available upon request'
       ],
-      footerNote: 'Mohammed Albukhaiti — Application for a Nature Conservation Volunteer Position',
+      footerNote: 'Mohammed Albukhaiti — Application for Environmental Volunteer Service, Amrum (Germany)',
       whatsapp: '966566743293'
     },
     experience: [
@@ -1102,7 +1102,11 @@
       { name: 'Total Station', level: 4, group: 'Surveying & Mapping' },
       { name: 'GPS/GNSS', level: 4, group: 'Surveying & Mapping' },
       { name: 'Topographic maps', level: 4, group: 'Surveying & Mapping' },
-      { name: 'Cross-sections', level: 4, group: 'Surveying & Mapping' },
+      { name: 'Google Earth', level: 4, group: 'Surveying & Mapping' },
+      { name: 'AutoCAD', level: 4, group: 'Digital & Research' },
+      { name: 'Microsoft Office', level: 4, group: 'Digital & Research' },
+      { name: 'AI research tools', level: 4, group: 'Digital & Research' },
+      { name: 'Research & documentation', level: 4, group: 'Digital & Research' },
       { name: 'Excel', level: 4, group: 'Data, Teamwork & Field Readiness' },
       { name: 'Data entry', level: 5, group: 'Data, Teamwork & Field Readiness' },
       { name: 'Accuracy checks', level: 5, group: 'Data, Teamwork & Field Readiness' },
@@ -1110,8 +1114,8 @@
     ],
     languages: [
       { name: 'Arabic', level: 5, note: 'Native', group: '' },
-      { name: 'English', level: 2, note: 'Basic (A2) — improving', group: '' },
-      { name: 'German', level: 1, note: 'Beginner — committed to reaching B1 before departure', group: '' }
+      { name: 'English', level: 3, note: 'Intermediate (B1) — improving', group: '' },
+      { name: 'German', level: 1, note: 'Beginner — willing to learn (no previous knowledge)', group: '' }
     ],
     projects: [],
     certifications: [
@@ -1122,15 +1126,15 @@
 
   /* ---------------- 15) تطوّع حماية الطبيعة — عربي ---------------- */
   PRESETS.push({
-    name: 'محمد البخيتي — تطوّع حماية الطبيعة',
+    name: 'محمد البخيتي — تطوّع بيئي في أمروم',
     template: 'elite',
     accent: '#1E4436',
     accent2: '#A9812F',
     lang: 'ar',
     personal: Object.assign({}, CONTACT, {
       fullName: 'محمد البخيتي علي البخيتي',
-      jobTitle: 'متقدّم — برنامج تطوّع في حماية الطبيعة',
-      summary: 'متقدّم مُجدّ ومسؤول، بخلفية تقنية في المساحة: دبلوم تقني في المساحة والطرق لمدة سنتين (معدل تراكمي 86.13% — جيد جدًا)، ودبلوم مساح هندسي لمدة 40 ساعة بتقدير 95% (ممتاز). تدرّبت على جمع البيانات الميدانية بأجهزة المحطة الشاملة وGPS/GNSS، وعلى إعداد الخرائط الطبوغرافية وتوثيق الملاحظات بدقة، وهي مهارات تنتقل مباشرة إلى مراقبة الحياة الفطرية ورسم الموائل وسجلات حفظ الطبيعة. مستعدّ للعمل الميداني الخارجي، وموثوق في العمل الجماعي، وملتزم بتعلّم الألمانية قبل بدء البرنامج.'
+      jobTitle: 'متقدّم — خدمة تطوّعية بيئية في جزيرة أمروم (ألمانيا)',
+      summary: 'متقدّم مُجدّ وقابل للتكيّف، يسعى إلى فرصة تطوّع بيئي لمدة ستة أشهر في جزيرة أمروم بألمانيا، تبدأ في 1 مارس 2027. شهادة الثانوية العامة (القسم العلمي 2025)، ودبلوم تقني في المساحة والطرق لمدة سنتين (معدل تراكمي 86.13% — جيد جدًا)، ودبلوم مساح هندسي لمدة 40 ساعة بتقدير 95% (ممتاز). تدرّبت على جمع البيانات الميدانية بأجهزة المحطة الشاملة وGPS/GNSS، وعلى إعداد الخرائط الطبوغرافية وتوثيق الملاحظات بدقة، معرفة عملية بـ AutoCAD وGoogle Earth وحزمة Office وأدوات الذكاء الاصطناعي للبحث، وهي مهارات تنتقل مباشرة إلى مراقبة الحياة الفطرية ورسم الموائل وسجلات حفظ الطبيعة. متحمّس لتعلّم الألمانية والمساهمة في فريق دولي واكتساب خبرة في بيئة ثقافية مختلفة.'
     }),
     extra: {
       mini: 'سيرة ذاتية',
@@ -1140,9 +1144,9 @@
       processTitle: '', process: [], gridTitle: '', grid: [], tools: [],
       readinessTitle: 'الجاهزية',
       readiness: [
-        'تاريخ البدء المفضّل: 1 مارس 2027 · المدة المفضّلة: 12 شهرًا',
-        'تاريخ الميلاد: 3 يونيو 2002 · الجنسية: يمني',
-        'مقيم حاليًا في المملكة العربية السعودية، ويحتاج إلى تأشيرة تطوّع ألمانية، ومستعد لاستكمال كافة الإجراءات',
+        'تاريخ البدء المفضّل: 1 مارس 2027 · المدة المفضّلة: 6 أشهر',
+        'مكان التطوّع: جزيرة أمروم، ألمانيا · قد تُشترط تأشيرة وطنية ألمانية، ويُتحقَّق من الأهلية مع الجهة المستضيفة',
+        'تاريخ الميلاد: 3 يونيو 2002 · الجنسية: يمني · مقيم حاليًا في الرياض، السعودية',
         'المراجع: تُقدَّم عند الطلب'
       ],
       footerNote: 'محمد البخيتي — طلب تطوّع في حماية الطبيعة',
@@ -1182,7 +1186,11 @@
       { name: 'المحطة الشاملة', level: 4, group: 'المساحة والخرائط' },
       { name: 'GPS/GNSS', level: 4, group: 'المساحة والخرائط' },
       { name: 'الخرائط الطبوغرافية', level: 4, group: 'المساحة والخرائط' },
-      { name: 'المقاطع والقطاعات', level: 4, group: 'المساحة والخرائط' },
+      { name: 'Google Earth', level: 4, group: 'المساحة والخرائط' },
+      { name: 'AutoCAD', level: 4, group: 'المهارات الرقمية والبحث' },
+      { name: 'حزمة Microsoft Office', level: 4, group: 'المهارات الرقمية والبحث' },
+      { name: 'أدوات الذكاء الاصطناعي للبحث', level: 4, group: 'المهارات الرقمية والبحث' },
+      { name: 'إعداد وتوثيق البحوث', level: 4, group: 'المهارات الرقمية والبحث' },
       { name: 'Excel', level: 4, group: 'البيانات والحاسب' },
       { name: 'إدخال البيانات', level: 5, group: 'البيانات والحاسب' },
       { name: 'تدقيق الأرقام', level: 5, group: 'البيانات والحاسب' },
@@ -1194,8 +1202,8 @@
     ],
     languages: [
       { name: 'العربية', level: 5, note: 'اللغة الأم', group: '' },
-      { name: 'الإنجليزية', level: 2, note: 'أساسي (A2) — قيد التحسين', group: '' },
-      { name: 'الألمانية', level: 1, note: 'مبتدئ — ملتزم بالوصول إلى B1 قبل السفر', group: '' }
+      { name: 'الإنجليزية', level: 3, note: 'متوسط (B1) — قيد التحسين', group: '' },
+      { name: 'الألمانية', level: 1, note: 'مبتدئ — مستعد لتعلّمها (لا معرفة سابقة)', group: '' }
     ],
     projects: [],
     certifications: [

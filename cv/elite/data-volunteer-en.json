@@ -3,17 +3,17 @@
     "lang": "en",
     "updated": "October 2026",
     "fileBase": "cv-volunteer-en",
-    "title": "Mohammed Albukhaiti — Nature Conservation Volunteer Application",
+    "title": "Mohammed Albukhaiti — Environmental Volunteer Service, Amrum",
     "accent": "#1E4436",
     "accent2": "#A9812F",
     "compact": true
   },
   "personal": {
     "fullName": "Mohammed Albukhaiti Ali Albukhaiti",
-    "jobTitle": "Applicant — Nature Conservation Volunteer Programme",
+    "jobTitle": "Applicant — Environmental Volunteer Service, Amrum (Germany)",
     "jobTitleLine2": "Field surveying · Data documentation · Outdoor work",
     "eyebrow": "Curriculum Vitae",
-    "status": "Available March 2027",
+    "status": "Available 1 March 2027",
     "phone": "+966 56 674 3293",
     "email": "Mohammedalbkhty@gmail.com",
     "city": "Riyadh, Saudi Arabia · Yemeni national",
@@ -22,7 +22,7 @@
     "website": "engmohammeda.github.io/portfolio",
     "websiteUrl": "https://engmohammeda.github.io/portfolio/"
   },
-  "summary": "Motivated applicant with a technical background in surveying: a two-year Technical Diploma in Surveying and Roads (86.13% cumulative, Very Good) and a 40-hour Survey Engineer Diploma graded 95% (Excellent). Trained in field data collection with Total Station and GPS/GNSS, topographic mapping and accurate documentation — skills that carry directly into wildlife observation, habitat mapping and conservation records. Ready for outdoor fieldwork, reliable in a team, and committed to learning German before the placement.",
+  "summary": "Motivated and adaptable applicant seeking a six-month environmental volunteer placement on Amrum, Germany, starting 1 March 2027. Background: General Secondary Education (Scientific Section, 2025), a two-year Technical Diploma in Surveying and Roads (86.13% cumulative, Very Good) and a 40-hour Survey Engineer Diploma graded 95% (Excellent). Trained in field data collection with Total Station and GPS/GNSS, topographic mapping and accurate documentation; working knowledge of AutoCAD, Google Earth, Microsoft Office and AI research tools — all directly applicable to wildlife observation, habitat mapping and conservation records. Keen to learn German and contribute responsibly to an international team.",
   "experience": [
     {
       "role": "Professional Training — Survey Engineer Diploma",
@@ -74,20 +74,35 @@
         "Total Station",
         "GPS/GNSS",
         "Topographic maps",
-        "Cross-sections"
+        "Google Earth"
       ]
     },
     {
-      "label": "Data, Teamwork & Field Readiness",
+      "label": "Digital & Research",
       "items": [
-        "Excel",
-        "Data entry",
-        "Accuracy checks",
-        "Occupational health & safety"
+        "AutoCAD",
+        "Microsoft Office",
+        "AI research tools",
+        "Research & documentation"
+      ]
+    },
+    {
+      "label": "Teamwork & Field Readiness",
+      "items": [
+        "Teamwork",
+        "Adaptability",
+        "Occupational health & safety",
+        "Outdoor readiness"
       ]
     }
   ],
   "education": [
+    {
+      "degree": "General Secondary Education Certificate — Scientific Section",
+      "school": "Ministry of Education, Republic of Yemen",
+      "year": "2025",
+      "note": "Physics, chemistry, biology and mathematics — a direct basis for ecological subjects."
+    },
     {
       "degree": "Technical Diploma in Surveying & Roads (2 years)",
       "school": "Technical Institute of Commerce & Industry — Ibb, Yemen",
@@ -102,7 +117,7 @@
     },
     {
       "name": "English",
-      "level": "Basic (A2) — improving"
+      "level": "Intermediate (B1) — improving"
     },
     {
       "name": "German",
@@ -114,10 +129,10 @@
     "Total Station 20 hrs (97%) · GPS/GNSS 15 hrs (92%) · Field practice 5 hrs (96%)"
   ],
   "availability": [
-    "Preferred start: 1 March 2027 · Preferred duration: 12 months",
-    "Date of birth: 3 June 2002 · Nationality: Yemeni",
-    "Currently residing in Saudi Arabia; requires a German volunteer visa and is ready to complete all procedures",
+    "Preferred start: 1 March 2027 · Duration: 6 months",
+    "Placement sought: Amrum, Germany · German national visa may be required; to be confirmed with the host organisation",
+    "Date of birth: 3 June 2002 · Yemeni national · Currently residing in Riyadh, Saudi Arabia",
     "References available upon request"
   ],
-  "footerNote": "Mohammed Albukhaiti — Application for a Nature Conservation Volunteer Position"
+  "footerNote": "Mohammed Albukhaiti — Application for Environmental Volunteer Service, Amrum (Germany)"
 }
