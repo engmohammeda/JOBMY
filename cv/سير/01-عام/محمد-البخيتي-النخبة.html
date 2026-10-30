@@ -198,6 +198,7 @@ bdi{ unicode-bidi:isolate }
   font-size:8.05pt; color:var(--body); line-height:1.75;
 }
 .ready span{ display:inline-flex; align-items:center; gap:1.6mm; margin-inline-end:5mm; white-space:nowrap }
+.ready span.wide{ flex-basis:100%; white-space:normal }
 .ready span::before{ content:""; width:1.2mm; height:1.2mm; background:var(--accent); opacity:.5; border-radius:50% }
 
 /* footer */
@@ -290,7 +291,7 @@ bdi{ unicode-bidi:isolate }
         <div><p class="col-h">الدورات والشهادات</p><div class="chips"><span class="chip">الحاسب الآلي — ICDL</span><span class="chip">المستندات الاحترافية — Word</span><span class="chip">خدمة العملاء</span><span class="chip">أدوات الذكاء الاصطناعي</span></div></div>
       </div>
     </section>
-<section class="sec"><div class="sec-head"><span class="sec-num">05</span><h2>الجاهزية</h2><span class="sec-en">Availability</span></div><div class="ready"><span>متاح للعمل فورًا — دوام كامل أو ورديات</span><span>مقيم في الرياض — البطحاء، انتقال مستقل</span><span>الحالة النظامية: تأشيرة زيارة عائلية، جاهز لاستكمال إجراءات التوظيف</span></div></section>
+<section class="sec"><div class="sec-head"><span class="sec-num">05</span><h2>الجاهزية</h2><span class="sec-en">Availability</span></div><div class="ready"><span class="">متاح للعمل فورًا — دوام كامل أو ورديات</span><span class="">مقيم في الرياض — البطحاء، انتقال مستقل</span></div></section>
 
     <footer class="foot">
       <span>سيرة ذاتية — محمد البخيتي · موظف مكتب خدمات عامة · الرياض — البطحاء</span>
@@ -298,9 +299,9 @@ bdi{ unicode-bidi:isolate }
     </footer>
 </main>
 
-  <div class="toolbar" role="toolbar" aria-label="أدوات الملف">
-    <button type="button" class="primary" onclick="window.print()">طباعة / حفظ PDF</button>
-    <button type="button" id="editBtn">تفعيل التعديل</button>
+  <div class="toolbar" role="toolbar" aria-label="{L['toolbar']}">
+    <button type="button" class="primary" onclick="window.print()">{L['print']}</button>
+    <button type="button" id="editBtn">{L['edit']}</button>
   </div>
   <script>
     (function () {
@@ -311,7 +312,7 @@ bdi{ unicode-bidi:isolate }
         on = !on;
         sheet.setAttribute('contenteditable', on ? 'true' : 'false');
         sheet.style.outline = on ? '2px dashed rgba(27,58,92,.35)' : 'none';
-        btn.textContent = on ? 'إنهاء التعديل' : 'تفعيل التعديل';
+        btn.textContent = on ? '{L['done']}' : '{L['edit']}';
       });
     })();
   </script>

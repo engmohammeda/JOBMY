@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "lang": "en",
+    "updated": "October 2026",
+    "fileBase": "cv-elite-solar-en",
+    "title": "Mohammed Albukhaiti — Solar Energy Sales",
+    "accent": "#143C3A",
+    "accent2": "#D68F1E",
+    "compact": true
+  },
+  "personal": {
+    "fullName": "Mohammed Albukhaiti",
+    "jobTitle": "Sales Representative — Solar Energy",
+    "jobTitleLine2": "Direct sales · Negotiation & closing · Solar system basics",
+    "eyebrow": "Curriculum Vitae",
+    "status": "Available immediately",
+    "phone": "+966 56 674 3293",
+    "email": "Mohammedalbkhty@gmail.com",
+    "city": "Riyadh — Al-Batha, Saudi Arabia",
+    "linkedin": "linkedin.com/in/mohammed-albukhaiti-215a41302",
+    "linkedinUrl": "https://www.linkedin.com/in/mohammed-albukhaiti-215a41302/",
+    "website": "engmohammeda.github.io/portfolio",
+    "websiteUrl": "https://engmohammeda.github.io/portfolio/"
+  },
+  "summary": "Sales representative with hands-on experience in direct selling and customer service: I identify the customer's need and budget before any offer, explain specifications in plain language, negotiate, handle objections and close the sale with add-ons that raise the ticket value. I work to sales targets and track results in Excel. I have working knowledge of solar energy systems (panels, inverters, batteries, load calculation and net metering) and a genuine interest in the renewable energy sector. Based in Riyadh — Al-Batha.",
+  "experience": [
+    {
+      "role": "Sales & Cashier Supervisor",
+      "org": "Retail store",
+      "start": "2025",
+      "end": "2026",
+      "current": false,
+      "bullets": [
+        "Welcomed customers, identified need and budget before presenting, then recommended the right product and explained the difference between options in plain language.",
+        "Negotiated price, closed the sale and handled objections (price, competitor comparison, availability), bringing undecided customers back to buy.",
+        "Used upselling and accessories to raise the average ticket value, and followed up customers who did not close at a later date.",
+        "Ran the POS and cashier, prepared a daily sales report in Excel, and monitored stock, shortages and product display."
+      ]
+    },
+    {
+      "role": "Office & Customer Service Assistant",
+      "org": "Bookshop & service centre",
+      "start": "2023",
+      "end": "2025",
+      "current": false,
+      "bullets": [
+        "Daily customer service: explained products and services, completed requests quickly and checked quality before handover, handling objections professionally.",
+        "Built relationships with repeat customers and followed their requests to completion, scheduling appointments and coordinating between departments.",
+        "Entered and archived data and prepared offers and documents in Word and Excel, tracking shortages with suppliers and re-ordering."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "label": "Sales & negotiation",
+      "items": [
+        "Needs discovery",
+        "Persuasive pitch",
+        "Negotiation & closing",
+        "Upselling",
+        "Sales targets"
+      ]
+    },
+    {
+      "label": "Solar basics",
+      "items": [
+        "Panels, inverters, batteries",
+        "Load estimate & array sizing",
+        "On-grid, off-grid, hybrid",
+        "Net metering & savings"
+      ]
+    },
+    {
+      "label": "Customer service",
+      "items": [
+        "Welcoming reception",
+        "Active listening",
+        "After-sales follow-up",
+        "Trust & referrals"
+      ]
+    },
+    {
+      "label": "Customer acquisition",
+      "items": [
+        "Field visits",
+        "Local network",
+        "Asking for referrals",
+        "Organised Excel follow-up"
+      ]
+    },
+    {
+      "label": "Computer & data",
+      "items": [
+        "Excel — reports & tracking",
+        "Word — offers & documents",
+        "PowerPoint — product pitch",
+        "Data entry & checking"
+      ]
+    },
+    {
+      "label": "Personal",
+      "items": [
+        "Reliability & commitment",
+        "Politeness & presentation",
+        "Working under pressure",
+        "Fast product learning"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Two-year Technical Diploma",
+      "school": "",
+      "year": "2026",
+      "note": "Technical background in surveying and precision instruments — strengthens understanding of specifications and numbers, and explaining a technical product simply."
+    }
+  ],
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "Native"
+    },
+    {
+      "name": "English",
+      "level": "Basic — improving"
+    }
+  ],
+  "certifications": [
+    "Customer Service",
+    "ICDL — Computer Literacy",
+    "Excel — Reports & Tables",
+    "AI Tools"
+  ],
+  "availability": [
+    "Available immediately — full time, 8 hours per day",
+    "Based in Riyadh — Al-Batha; transport within Riyadh available",
+    "Committed to monthly sales targets with weekly result tracking",
+    "Fast learner of product specifications and solar systems"
+  ],
+  "footerNote": "Curriculum Vitae — Mohammed Albukhaiti · Solar Energy Sales · Riyadh"
+}
