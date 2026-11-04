@@ -1342,8 +1342,10 @@
 
       state.cvs.forEach(function (cv) {
         var jobTitle = cv.personal && cv.personal.jobTitle ? cv.personal.jobTitle : '';
-        if (storePreset && (cv.name.indexOf('مبيعات') !== -1 &&
-            /جلب عملاء|تقفيل صفقات/.test(jobTitle))) {
+        if (storePreset && cv.name.indexOf('مبيعات') !== -1 &&
+            cv.name.indexOf('جوالات') === -1 &&
+            jobTitle.indexOf('مبيعات') !== -1 &&
+            jobTitle.indexOf('عملاء') !== -1) {
           applyPresetFields(cv, storePreset);
           changed = true;
         }
