@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "lang": "en",
+    "updated": "October 2026",
+    "fileBase": "cv-elite-office-it-en",
+    "title": "Mohammed Albukhaiti — Office Administrator (Computer-Savvy)",
+    "accent": "#1E3557",
+    "accent2": "#C1873C",
+    "compact": true
+  },
+  "personal": {
+    "fullName": "Mohammed Albukhaiti",
+    "jobTitle": "Office Administrator — Computer-Savvy",
+    "jobTitleLine2": "Computers & Office suite · Active and fast · Organisation & follow-up",
+    "eyebrow": "Curriculum Vitae",
+    "status": "Available immediately",
+    "phone": "+966 56 674 3293",
+    "email": "Mohammedalbkhty@gmail.com",
+    "city": "Riyadh — Al-Batha, Saudi Arabia",
+    "linkedin": "linkedin.com/in/mohammed-albukhaiti-215a41302",
+    "linkedinUrl": "https://www.linkedin.com/in/mohammed-albukhaiti-215a41302/",
+    "website": "engmohammeda.github.io/portfolio",
+    "websiteUrl": "https://engmohammeda.github.io/portfolio/"
+  },
+  "summary": "Office administrator with solid computer skills: Windows, Word, Excel, PowerPoint, email and Google Drive, plus data entry, electronic archiving, printing and scanning, and quick fixes for simple IT problems. Active and quick on my feet, I handle several tasks at once without letting any request fall behind, and I learn any new program or system within days. Experienced in receiving visitors and following their transactions through to completion. Based in Riyadh — Al-Batha.",
+  "experience": [
+    {
+      "role": "Office & Customer Service Assistant",
+      "org": "Bookshop & service centre",
+      "start": "2023",
+      "end": "2025",
+      "current": false,
+      "bullets": [
+        "Prepared and formatted official letters and documents in Word and built tables and reports in Excel.",
+        "Entered and checked data, and filed documents both physically and electronically so any file could be retrieved in seconds.",
+        "Handled printing, photocopying and scanning, and prepared files as PDFs for email or WhatsApp delivery.",
+        "Received visitors, answered enquiries and followed requests through to completion, coordinating between departments and scheduling appointments.",
+        "Fixed simple technical issues with computers, printers and the network, and set up devices and software when needed."
+      ]
+    },
+    {
+      "role": "Sales & Cashier Supervisor",
+      "org": "Retail store",
+      "start": "2025",
+      "end": "2026",
+      "current": false,
+      "bullets": [
+        "Ran the POS and cashier, processed payments, issued invoices and closed shifts with an accurate cash reconciliation.",
+        "Prepared a daily sales report in Excel and monitored stock, shortages, re-ordering and product display.",
+        "Served customers, explained products and closed sales politely and quickly at peak times, with after-sales follow-up."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "label": "Computers & systems",
+      "items": [
+        "Windows — setup & install",
+        "Word — documents & letters",
+        "Excel — tables, formulas, reports",
+        "PowerPoint — presentations",
+        "Email & Gmail",
+        "Google Drive & cloud"
+      ]
+    },
+    {
+      "label": "Office work",
+      "items": [
+        "Data entry & checking",
+        "Paper & electronic archiving",
+        "Printing, copying, scanning",
+        "PDF conversion",
+        "Scheduling & follow-up",
+        "Calls & correspondence"
+      ]
+    },
+    {
+      "label": "Energy & speed",
+      "items": [
+        "Quick on my feet",
+        "Multiple tasks at once",
+        "On-time delivery",
+        "Working under pressure"
+      ]
+    },
+    {
+      "label": "IT troubleshooting",
+      "items": [
+        "Printer & network issues",
+        "Software & driver installation",
+        "Backup & file protection",
+        "AI tools to speed up work"
+      ]
+    },
+    {
+      "label": "Visitor service",
+      "items": [
+        "Welcoming reception",
+        "Listening & clarifying",
+        "Follow-up to completion",
+        "Confidentiality & honesty"
+      ]
+    },
+    {
+      "label": "Learning",
+      "items": [
+        "Fast on new systems",
+        "Research & summarising",
+        "Prioritising",
+        "Attention to detail"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Two-year Technical Diploma",
+      "school": "",
+      "year": "2026",
+      "note": "Technical background supporting accuracy, data organisation and confident handling of devices and figures."
+    }
+  ],
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "Native"
+    },
+    {
+      "name": "English",
+      "level": "Basic — improving"
+    }
+  ],
+  "certifications": [
+    "ICDL — Computer Literacy",
+    "Word — Professional Documents",
+    "Excel — Reports & Tables",
+    "Customer Service",
+    "AI Tools"
+  ],
+  "availability": [
+    "Available immediately — full time, can start at any time you set",
+    "Based in Riyadh — Al-Batha; transport within Riyadh available",
+    "Active: ready to move between offices and do field tasks if required",
+    "Can send any additional documents or work samples on request"
+  ],
+  "footerNote": "Curriculum Vitae — Mohammed Albukhaiti · Office Administrator · Riyadh"
+}
