@@ -5,7 +5,8 @@
     "fileBase": "cv-elite-solar",
     "title": "محمد البخيتي — موظف مبيعات الطاقة الشمسية",
     "accent": "#143C3A",
-    "accent2": "#D68F1E"
+    "accent2": "#D68F1E",
+    "compact": true
   },
   "personal": {
     "fullName": "محمد البخيتي",

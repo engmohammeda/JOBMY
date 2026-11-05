@@ -3,12 +3,12 @@
    عمود واحد · عناوين مرقّمة · خطوط شعرية · مساحات بيضاء
    ============================================================ */
 .tpl-elite{
-  padding:11mm 15mm 7mm 17mm;
+  padding:11mm 15mm 12mm 17mm;
   font-size:9.1pt;line-height:1.62;color:#333F4E;
   --el-ink:#141E2B;--el-body:#333F4E;--el-muted:#6C7887;
   --el-hair:#E4E9EF;--el-hair2:#D3DBE4;--el-soft:#F5F8FB;
 }
-.tpl-elite[dir="ltr"]{padding:11mm 17mm 7mm 15mm}
+.tpl-elite[dir="ltr"]{padding:11mm 17mm 12mm 15mm}
 .tpl-elite::before{
   content:"";position:absolute;inset-block:0;inset-inline-start:0;width:2.3mm;
   background:linear-gradient(180deg,var(--cv-accent) 0%,var(--cv-accent) 46%,var(--cv-accent2) 46%,var(--cv-accent2) 100%);
@@ -136,7 +136,7 @@
 
 
 /* ---------- English CVs: compact density (must fit exactly one A4) ---------- */
-.tpl-elite.el-en{ font-size:8.2pt !important; line-height:1.36 !important; padding:7mm 14mm 5mm !important; min-height:297mm }
+.tpl-elite.el-en{ font-size:8.1pt !important; line-height:1.36 !important; padding:7mm 14mm 11mm !important; min-height:297mm }
 .tpl-elite.el-en .el-head{ padding-bottom:2.2mm !important }
 .tpl-elite.el-en .el-eyebrow{ font-size:6.9pt !important }
 .tpl-elite.el-en .el-name{ font-size:22pt !important; line-height:1.04 !important }

@@ -248,21 +248,21 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
     if meta.get("compact") or (data.get("extra") or {}).get("compact"):
         compact = """
 <style>
-.sheet{padding:6.2mm 14mm 4.6mm;font-size:8.05pt;line-height:1.32}
+.sheet{padding:6.2mm 14mm 12.5mm;font-size:8.05pt;line-height:1.3}
 .head{padding-bottom:2.6mm}
 .name{font-size:25pt!important;letter-spacing:-.4pt}
 .role{font-size:9.4pt!important;margin-top:1mm}
 .meta{font-size:7.6pt!important;gap:1.6mm 5mm;margin-top:2.2mm}
-.sec{margin-top:2.3mm}
-.sec-head{margin-bottom:1.9mm;padding-bottom:1.1mm}
+.sec{margin-top:2.1mm}
+.sec-head{margin-bottom:1.75mm;padding-bottom:1mm}
 .sec-head h2{font-size:12.4pt}
 .summary{font-size:8.05pt;line-height:1.37}
-.exp{margin-top:1.45mm;padding-bottom:1.45mm}
+.exp{margin-top:1.15mm;padding-bottom:1.15mm}
 .exp-role{font-size:9.9pt}
 .exp-org{font-size:8.3pt;margin-top:.4mm}
-.bullets{margin-top:1.1mm;gap:.2mm}
-.bullets li{font-size:7.95pt;line-height:1.29;padding-inline-start:3.6mm}
-.skills dt,.skills dd{font-size:7.95pt;line-height:1.34;padding-block:.6mm}
+.bullets{margin-top:.9mm;gap:.15mm}
+.bullets li{font-size:7.9pt;line-height:1.25;padding-inline-start:3.6mm}
+.skills dt,.skills dd{font-size:7.9pt;line-height:1.28;padding-block:.45mm}
 .cols3{gap:3.6mm}
 .col-h{font-size:6.6pt!important;margin-bottom:1.4mm!important}
 .kv b{font-size:8.5pt}
@@ -274,26 +274,52 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
         if len(data.get("education", [])) > 1:
             compact += """
 <style>
-.sheet{padding:5.8mm 13.5mm 4.4mm;font-size:7.85pt;line-height:1.3}
+.sheet{padding:5.8mm 13.5mm 12mm;font-size:7.85pt;line-height:1.28}
 .name{font-size:20pt!important}
 .role{font-size:8.8pt!important;margin-top:.7mm}
 .meta{font-size:7pt!important;gap:1.1mm 3.8mm;margin-top:1.5mm}
-.sec{margin-top:2mm}
-.sec-head{margin-bottom:1.2mm;padding-bottom:.8mm}
+.sec{margin-top:1.85mm}
+.sec-head{margin-bottom:1.15mm;padding-bottom:.75mm}
 .sec-head h2{font-size:11pt!important}
-.summary{font-size:7.85pt;line-height:1.33}
-.exp{margin-top:1.3mm;padding-bottom:1.3mm}
+.summary{font-size:7.8pt;line-height:1.3}
+.exp{margin-top:1.15mm;padding-bottom:1.15mm}
 .exp-role{font-size:9pt!important}
 .exp-org{font-size:7.7pt!important}
-.bullets li{font-size:7.75pt!important;line-height:1.26;padding-inline-start:3.5mm}
-.skills dt,.skills dd{font-size:7.7pt!important;line-height:1.28;padding-block:.5mm}
+.bullets li{font-size:7.7pt!important;line-height:1.22;padding-inline-start:3.5mm}
+.skills dt,.skills dd{font-size:7.65pt!important;line-height:1.23;padding-block:.4mm}
 .kv b{font-size:8.1pt}
 .kv .sub{font-size:7.1pt!important}
 .kv .note{font-size:6.7pt!important;line-height:1.25}
 .chip{font-size:6.8pt;padding:.45mm 1.6mm}
 .ready{font-size:7.15pt;padding:1.15mm 2.1mm;gap:.75mm 2.9mm}
 .ready span.wide{flex-basis:100%;white-space:normal!important}
-.foot{font-size:6.4pt;margin-top:.9mm;padding-top:.8mm}
+.foot{font-size:6.5pt;margin-top:1mm;padding-top:.9mm}
+</style>"""
+
+    # ---- الدرجة الثالثة: لمن لا يزال يتجاوز منطقة الأمان (meta.dense) ----
+    if meta.get("dense") or (data.get("extra") or {}).get("dense"):
+        compact += """
+<style>
+.sheet{padding:5.4mm 13mm 12.5mm;font-size:7.6pt;line-height:1.25}
+.name{font-size:18.6pt!important;letter-spacing:-.3pt}
+.role{font-size:8.4pt!important;margin-top:.6mm}
+.meta{font-size:6.7pt!important;gap:.9mm 3.4mm;margin-top:1.2mm}
+.sec{margin-top:1.6mm}
+.sec-head{margin-bottom:.95mm;padding-bottom:.65mm}
+.sec-head h2{font-size:10.3pt!important}
+.summary{font-size:7.6pt!important;line-height:1.26}
+.exp{margin-top:.95mm;padding-bottom:.95mm}
+.exp-role{font-size:8.6pt!important}
+.exp-org{font-size:7.4pt!important}
+.bullets li{font-size:7.45pt!important;line-height:1.19;padding-inline-start:3.3mm}
+.skills dt,.skills dd{font-size:7.4pt!important;line-height:1.19;padding-block:.3mm}
+.kv b{font-size:7.9pt!important}
+.kv .sub{font-size:6.9pt!important}
+.kv .note{font-size:6.5pt!important;line-height:1.2}
+.chip{font-size:6.6pt;padding:.4mm 1.5mm}
+.ready{font-size:6.9pt!important;padding:1mm 1.9mm;gap:.6mm 2.6mm}
+.ready span.wide{flex-basis:100%;white-space:normal!important}
+.foot{font-size:6.2pt;margin-top:.8mm;padding-top:.7mm}
 </style>"""
     return f"""<!doctype html>
 <html lang="{LANG}" dir="{DIR}">
@@ -423,7 +449,7 @@ def save_docx() -> str:
     sec = doc.sections[0]
     sec.page_width, sec.page_height = Cm(21), Cm(29.7)
     sec.top_margin = Cm(1.5)
-    sec.bottom_margin = Cm(1.3)
+    sec.bottom_margin = Cm(1.6)
     sec.left_margin = Cm(1.7)
     sec.right_margin = Cm(1.7)
     if LANG == "en":

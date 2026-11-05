@@ -137,7 +137,6 @@
         'لا أنتظر العميل في الفرع؛ أخرج إليه وأبحث عنه من علاقاتي ومن ميدان العمل.',
         'أقيّم الحاجة الفعلية لا الكلام، وأحوّل الصفقة الواحدة إلى عميل دائم.',
         'أتابع مستهدفاتي بالأرقام يوميًا وأراجع ما لم ينجح حتى أعرف سبب فقده.',
-        'أتعامل مع الرفض كخطوة في الطريق وأعود للعميل بعرض أفضل في الوقت المناسب.'
       ],
       processTitle: 'خطة عملي لتحقيق الأرقام',
       process: [
@@ -150,7 +149,6 @@
       grid: [
         { title: 'علاقاتي في التجارة', desc: 'شبكة أصحاب متاجر وموردين من عملي الميداني قابلة للتحويل إلى عملاء.' },
         { title: 'نظام التوصيات', desc: 'أطلب من كل عميل راضٍ اسمين جديدين قبل إغلاق الملف.' },
-        { title: 'شراكات محلية', desc: 'اتفاقات تبادل عملاء مع معارض السيارات والمكاتب في نفس الحي.' },
         { title: 'متابعة رقمية منظمة', desc: 'قوائم على Excel مصنفة بالحالة وتاريخ المتابعة لا رسائل عشوائية.' }
       ],
       tools: ['قوائم العملاء', 'Excel', 'Word', 'تقارير المبيعات', 'إدخال البيانات', 'البريد الإلكتروني'],
@@ -159,8 +157,7 @@
         'مقيم في الرياض — البطحاء',
         '21 سنة',
         'مباشرة فورية',
-        'متحرك داخل الرياض',
-        'ورديات مرنة'
+        'متحرك داخل الرياض — ورديات مرنة'
       ],
       footerNote: 'جاهز للمباشرة فورًا وقابل للتفاوض',
       whatsapp: '966566743293'
@@ -269,7 +266,6 @@
         'أسجل المعاملات بدقة وأتأكد من المبلغ وطريقة الدفع قبل إغلاق كل عملية.',
         'أتحمل مسؤولية عهدة الصندوق من الاستلام حتى تسوية الوردية.',
         'أعرض الخدمات الإضافية مثل الضمان الممتد والتركيب بأسلوب مقنع غير مزعج.',
-        'أحافظ على ترتيب محطة العمل وأتبع إجراءات المتجر في كل وردية.'
       ],
       processTitle: 'طريقتي في إنهاء كل معاملة',
       process: [
@@ -471,60 +467,6 @@
       { name: 'العمل تحت الضغط', level: 5, group: 'مهارات شخصية' },
       { name: 'الدقة', level: 4, group: 'مهارات شخصية' },
       { name: 'التعلم السريع', level: 5, group: 'مهارات شخصية' }
-    ]
-  }));
-
-  /* ---------------- 7) موظف مكتب خدمات عامة ---------------- */
-  PRESETS.push(cv({
-    name: 'محمد البخيتي — موظف مكتب خدمات عامة',
-    template: 'pro',
-    accent: '#1f3a5f',
-    accent2: '#c9a227',
-    jobTitle: 'موظف مكتب خدمات عامة',
-    summary: 'موظف مكتب خدمات عامة منظم وخدوم، خبرة سنتين في مكتب أعمال ومكتبة: إعداد المستندات والخطابات وتنسيقها، تلخيص المعاملات، إدخال البيانات والأرشفة، واستقبال المراجعين حتى إنجاز طلباتهم. أجيد الحاسب وبرامج الأوفيس إجادة تامة وأستخدم أدوات الذكاء الاصطناعي لرفع إنتاجية المكتب. سريع التعلم — أتقن أي نظام جديد في أيام — وأبحث عن استقرار مهني في الرياض.',
-    extra: {
-      whatsapp: '966566743293',
-      footerNote: 'سيرة ذاتية — محمد البخيتي • موظف مكتب خدمات عامة • الرياض — البطحاء',
-      readiness: [
-        'مقيم في الرياض — البطحاء، متاح للعمل فورًا',
-        'سريع التعلم — أتقن أي نظام جديد بسرعة وأطوّر نفسي باستمرار',
-        'التوصيات وملف الأعمال متاحة عند الطلب'
-      ]
-    },
-    experience: [
-      {
-        role: 'موظف إداري ومكتبي — خدمات المستندات', company: 'مكتبة ومركز خدمات',
-        start: '2023', end: '2025', current: false,
-        description: 'إعداد وتنسيق المستندات والخطابات الرسمية بالعربية والإنجليزية ومراجعتها قبل الطباعة.\nتلخيص المعاملات وتجهيز ملخصات واضحة عنها، ما رفع سرعة المراجعة والإنجاز.\nإدخال البيانات وتنظيم السجلات على Excel والأرشفة الورقية والإلكترونية.\nاستقبال المراجعين والرد على استفساراتهم ومتابعة طلباتهم حتى إتمامها.\nتوظيف أدوات الذكاء الاصطناعي في الصياغة والتلخيص وتجهيز قوالب للمستندات المتكررة.'
-      },
-      {
-        role: 'مسؤول مبيعات وكاشير', company: 'متجر تجزئة',
-        start: '2025', end: '2026', current: false,
-        description: 'تعامل يومي مباشر مع العملاء: استقبال، شرح، معالجة اعتراضات، وإتمام الطلب بلباقة.\nإدخال البيانات وإعداد تقارير المبيعات ومطابقة الأرقام بدقة على Excel.'
-      }
-    ],
-    skills: [
-      { name: 'Word — صياغة وتنسيق المستندات والخطابات', level: 5, group: 'الحاسب وبرامج الأوفيس' },
-      { name: 'Excel — جداول، معادلات، تقارير', level: 4, group: 'الحاسب وبرامج الأوفيس' },
-      { name: 'PowerPoint — عروض تقديمية', level: 4, group: 'الحاسب وبرامج الأوفيس' },
-      { name: 'Outlook و Gmail — بريد ومراسلات', level: 4, group: 'الحاسب وبرامج الأوفيس' },
-      { name: 'Google Docs / Sheets / Drive — عمل سحابي', level: 4, group: 'الحاسب وبرامج الأوفيس' },
-      { name: 'صياغة الخطابات والمستندات الرسمية', level: 5, group: 'الأعمال المكتبية والسكرتارية' },
-      { name: 'تلخيص المعاملات وتجهيز الملخصات', level: 5, group: 'الأعمال المكتبية والسكرتارية' },
-      { name: 'الأرشفة الورقية والإلكترونية', level: 4, group: 'الأعمال المكتبية والسكرتارية' },
-      { name: 'إدخال البيانات وتدقيقها', level: 4, group: 'الأعمال المكتبية والسكرتارية' },
-      { name: 'استقبال المراجعين والرد على الاستفسارات', level: 5, group: 'خدمة العملاء والتعامل مع الجمهور' },
-      { name: 'الاستماع الفعّال وحل الاعتراضات', level: 4, group: 'خدمة العملاء والتعامل مع الجمهور' },
-      { name: 'متابعة الطلبات حتى الإنجاز', level: 5, group: 'خدمة العملاء والتعامل مع الجمهور' },
-      { name: 'السرية والأمانة والالتزام', level: 5, group: 'خدمة العملاء والتعامل مع الجمهور' },
-      { name: 'سرعة تعلّم أي منصة أو نظام جديد', level: 5, group: 'المنصات الحكومية والأنظمة' },
-      { name: 'أبشر، قوى، ناجز، اعتماد — جاهز للعمل عليها', level: 4, group: 'المنصات الحكومية والأنظمة' },
-      { name: 'إدخال الطلبات ومتابعة الحالة وتحديثها', level: 4, group: 'المنصات الحكومية والأنظمة' },
-      { name: 'رفع المستندات إلكترونيًا والتأكد من اكتمالها', level: 4, group: 'المنصات الحكومية والأنظمة' },
-      { name: 'ChatGPT و Gemini و Copilot', level: 4, group: 'أدوات الذكاء الاصطناعي' },
-      { name: 'تلخيص المستندات الطويلة واستخراج النقاط', level: 4, group: 'أدوات الذكاء الاصطناعي' },
-      { name: 'صياغة الخطابات والمراسلات', level: 4, group: 'أدوات الذكاء الاصطناعي' },
-      { name: 'أتمتة المهام المتكررة وتنظيم البيانات', level: 3, group: 'أدوات الذكاء الاصطناعي' }
     ]
   }));
 
@@ -1044,10 +986,7 @@
       website: 'https://engmohammeda.github.io/portfolio/',
       linkedin: 'https://www.linkedin.com/in/mohammed-albukhaiti-215a41302/',
       github: '', behance: '', x: '', photo: '',
-      summary: 'Motivated and adaptable applicant seeking a six-month environmental volunteer placement on Amrum, Germany, starting 1 March 2027. Background: General Secondary Education (Scientific Section, 2025), a two-year Technical Diploma in Surveying and Roads (86.13% cumulative, Very Good) and a 40-hour Survey Engineer Diploma graded 95% (Excellent). Trained in field data collection with Total Station and GPS/GNSS, topographic mapping and accurate documentation; working knowledge of AutoCAD, Google Earth, Microsoft Office and AI research tools — all directly applicable to wildlife observation, habitat mapping and conservation records. Keen to learn German and contribute responsibly to an international team.'
-    },
-    extra: {
-      mini: 'Curriculum Vitae',
+      summary: 'Applicant for a six-month environmental volunteer placement on Amrum, Germany, from 1 March 2027. Background: Secondary Education (Scientific, 2025), a two-year Technical Diploma in Surveying and Roads (86.13%, Very Good) and a 40-hour Survey Engineer Diploma graded 95% (Excellent). Trained in field data collection with Total Station and GPS/GNSS, topographic mapping and accurate documentation; working knowledge of AutoCAD, Google Earth, Microsoft Office and AI research tools — directly applicable to wildlife observation, habitat mapping and conservation records. Keen to learn German and contribute to an international team.',
       compact: true,
       english: 'Field surveying · Data documentation · Outdoor work',
       intro: '', highlights: [], offerTitle: '', offerItems: [],
