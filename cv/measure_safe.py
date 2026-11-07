@@ -16,7 +16,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SAFE = 284.0
 
 def files():
-    return sorted(glob.glob(os.path.join(HERE, "سير", "0*", "*.html")))
+    return sorted(glob.glob(os.path.join(HERE, "سير", "[0-9]*", "*.html")))
 
 JS = """() => {
   const mm = 96/25.4;
@@ -30,6 +30,7 @@ JS = """() => {
   return {
     sheetH: sheet.offsetHeight/mm,
     scrollH: sheet.scrollHeight/mm,
+    clipped: sheet.scrollHeight - sheet.clientHeight > 1,
     bottom: (last.bottom - sb.top)/mm,
     top:    (last.top - sb.top)/mm,
     fontSize: getComputedStyle(sheet).fontSize,
@@ -54,8 +55,11 @@ def main():
     print(f"{'السيرة':46s} {'آخر عنصر':>10s} {'ارتفاع':>8s} {'حالة':>12s}")
     print("─" * 82)
     for name, r in rows:
-        ok = r["bottom"] <= SAFE
-        flag = "✔ آمنة" if ok else f"✘ تُقصّ +{r['bottom']-SAFE:.1f}"
+        ok = r["bottom"] <= SAFE and not r.get("clipped")
+        if r.get("clipped"):
+            flag = "✘ فيض مقصوص"
+        else:
+            flag = "✔ آمنة" if ok else f"✘ تُقصّ +{r['bottom']-SAFE:.1f}"
         worst = max(worst, r["bottom"])
         print(f"{name[:44]:46s} {r['bottom']:9.1f}مم {r['sheetH']:7.1f}مم {flag:>12s}")
     print("─" * 82)

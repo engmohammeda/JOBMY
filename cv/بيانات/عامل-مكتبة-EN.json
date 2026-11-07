@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "lang": "en",
+    "updated": "October 2026",
+    "fileBase": "cv-elite-library-clerk-en",
+    "title": "Mohammed Albukhaiti — Library/Office Clerk (Computers)",
+    "accent": "#26424E",
+    "accent2": "#C08A3E",
+    "compact": true,
+    "dense": true
+  },
+  "personal": {
+    "fullName": "Mohammed Albukhaiti",
+    "jobTitle": "Library/Office Clerk — Computers & Customer Service",
+    "jobTitleLine2": "Strong computer skills · Office organisation · Ready to learn printing & wrapping",
+    "eyebrow": "Curriculum Vitae",
+    "status": "Available immediately",
+    "phone": "+966 56 674 3293",
+    "email": "Mohammedalbkhty@gmail.com",
+    "city": "Riyadh — Al-Batha, Saudi Arabia",
+    "linkedin": "linkedin.com/in/mohammed-albukhaiti-215a41302",
+    "linkedinUrl": "https://www.linkedin.com/in/mohammed-albukhaiti-215a41302/",
+    "website": "engmohammeda.github.io/portfolio",
+    "websiteUrl": "https://engmohammeda.github.io/portfolio/"
+  },
+  "summary": "Library/office clerk with two years in a bookshop and service centre: confident with computers (Word, Excel, PowerPoint, email and Google Drive), data entry, electronic archiving and PDF conversion, and experienced in receiving visitors and following their requests to completion. Computers and office organisation are my core strength. Printing and wrapping I have not yet mastered — I have the basics of printing and photocopying, and I am ready to learn and be trained in them; I pick up any new working method within days. Based in Riyadh — Al-Batha.",
+  "experience": [
+    {
+      "role": "Library / Office Clerk & Customer Service",
+      "org": "Bookshop & service centre",
+      "start": "2023",
+      "end": "2025",
+      "current": false,
+      "bullets": [
+        "Daily computer work: preparing and formatting documents and letters in Word, tables and reports in Excel, and presentations in PowerPoint.",
+        "Entered and checked data, filed documents physically and electronically, and organised files so any document could be retrieved in seconds.",
+        "Converted documents to PDF for email or WhatsApp delivery, and handled printing, photocopying and scanning of everyday documents.",
+        "Received visitors, answered enquiries and followed requests through to completion, coordinating between departments and scheduling appointments.",
+        "Kept the office and shelves tidy, organised displays, tracked shortages with suppliers and re-ordered, and fixed simple technical issues with devices and printers."
+      ]
+    },
+    {
+      "role": "Sales & Cashier Supervisor",
+      "org": "Retail store",
+      "start": "2025",
+      "end": "2026",
+      "current": false,
+      "bullets": [
+        "Ran the POS and cashier, processed payments, issued invoices and closed shifts with an accurate reconciliation.",
+        "Prepared a daily sales report in Excel and monitored stock, shortages and product display.",
+        "Served customers, explained products and closed sales politely and quickly at peak times, with after-sales follow-up."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "label": "Computers & systems",
+      "items": [
+        "Windows — setup & install",
+        "Word — documents & letters",
+        "Excel — tables & reports",
+        "PowerPoint — presentations",
+        "Email & Gmail",
+        "Google Drive & cloud"
+      ]
+    },
+    {
+      "label": "Printing & wrapping — learning",
+      "items": [
+        "Basics of printing, copying, scanning",
+        "Ready to learn professional wrapping & binding",
+        "Ready for training on office/library machines",
+        "Fast at learning new working methods"
+      ]
+    },
+    {
+      "label": "Office work",
+      "items": [
+        "Data entry & checking",
+        "Paper & electronic archiving",
+        "PDF conversion",
+        "Scheduling & follow-up",
+        "Calls & correspondence"
+      ]
+    },
+    {
+      "label": "Visitor service",
+      "items": [
+        "Welcoming reception",
+        "Listening & clarifying",
+        "Follow-up to completion",
+        "Confidentiality & honesty"
+      ]
+    },
+    {
+      "label": "Office & organisation",
+      "items": [
+        "Shelves & displays",
+        "Shortages & suppliers",
+        "Files & documents"
+      ]
+    },
+    {
+      "label": "Energy & accuracy",
+      "items": [
+        "Quick on my feet",
+        "Several tasks at once",
+        "Attention to detail"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Two-year Technical Diploma",
+      "school": "",
+      "year": "2026",
+      "note": "Technical background supporting accuracy, data organisation and confident handling of devices."
+    }
+  ],
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "Native"
+    },
+    {
+      "name": "English",
+      "level": "Basic — improving"
+    }
+  ],
+  "certifications": [
+    "ICDL — Computer Literacy",
+    "Word — Professional Documents",
+    "Excel — Reports & Tables",
+    "Customer Service",
+    "AI Tools"
+  ],
+  "availability": [
+    "Available immediately — full time, can start at any time you set",
+    "Based in Riyadh — Al-Batha; transport within Riyadh available",
+    "Ready to be trained in printing and wrapping before or during work",
+    "Test me on any office or computer task — the result speaks for itself"
+  ],
+  "footerNote": "Curriculum Vitae — Mohammed Albukhaiti · Library/Office Clerk · Riyadh"
+}
