@@ -212,7 +212,7 @@ python3 cv/build_elite.py --docx     # Word فقط
 ```
 يتطلب PDF: `pip install playwright && python3 -m playwright install chromium`.
 
-## حزمة وظيفة «أخصائي خرائط جوجل» (Google Maps)
+## حزمة وظيفة أخصائي خرائط جوجل (Google Maps)
 
 حزمة تقديم كاملة لشاغر أخصائي تقني في خرائط Google، مبنية من نفس خط الإنتاج:
 
@@ -235,10 +235,10 @@ python3 cv/build_letter.py --data=خطابات/بيانات-خطاب-خرائط-
                            --out=خطابات/خطاب-خرائط-جوجل.pdf
 ```
 يتطلب: `pip install reportlab arabic-reshaper python-bidi fonttools brotli`
-(يُحوّل `build_pdf.py` خطوط `woff2` إلى TTF مدمجة — عربية + لاتينية — ويحفظها في `cv/.fonts-cache/`).
+(يُحوّل `build_pdf.py` خطوط `woff2` إلى TTF مدمجة ،  عربية + لاتينية ،  ويحفظها في `cv/.fonts-cache/`).
 
 ميزات `build_pdf.py`: شريط جانبي مزدوج اللون، عناوين أقسام مرقّمة، شرائح مهارات، محاذاة RTL
 مع تبرير عربي، روابط قابلة للنقر (هاتف/بريد/LinkedIn/الموقع)، و**بحث تلقائي عن أعلى مقياس**
 يجعل السيرة في صفحة A4 واحدة.
 
-> السيرة نفسها مضافة إلى قوالب التطبيق: افتح `index.html` ← السير الجاهزة ← **«أخصائي خرائط جوجل (Google Maps)»**.
+> السيرة نفسها مضافة إلى قوالب التطبيق: افتح `index.html` ← السير الجاهزة ← **أخصائي خرائط جوجل (Google Maps)**.

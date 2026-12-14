@@ -97,8 +97,8 @@ def draw_letter(data, path, k=1.0):
     y -= 7 * MM * k
 
     # ---------- جسم الخطاب ----------
-    body_size = 9.4 * k
-    lead = 1.62
+    body_size = 10.1 * k
+    lead = 1.72
     for par in data.get("body", []):
         for ln in d.wrap(par, "R", body_size, width):
             if y < 30 * MM:
@@ -111,7 +111,7 @@ def draw_letter(data, path, k=1.0):
                 y = PH - 22 * MM
             d.text_right(right, y, ln, "R", body_size, BODY)
             y -= body_size * lead
-        y -= 4.2 * MM * k
+        y -= 5.2 * MM * k
 
     # ---------- الخاتمة ----------
     y -= 3 * MM * k

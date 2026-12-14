@@ -148,12 +148,12 @@ def build_html(data: dict, embed_fonts: bool = True) -> str:
     for job in data["experience"]:
         start = esc(job.get("start", ""))
         if job.get("current"):
-            dates = f'<bdi>{start} — {L["present"]}</bdi>' if start else L["present"]
+            dates = f'<bdi>{start} إلى {L["present"]}</bdi>' if start else L["present"]
         else:
             end = esc(job.get("end", ""))
             has_ar = bool(re.search(r"[\u0600-\u06FF]", start + end))
             dirattr = '' if (has_ar or not is_ar) else ' dir="ltr"'
-            dates = f'<bdi{dirattr}>{start} — {end}</bdi>' if (start and end) else (start or end)
+            dates = f'<bdi{dirattr}>{start} إلى {end}</bdi>' if (start and end) else (start or end)
         bullets = "".join(f"<li>{esc(b)}</li>" for b in job["bullets"])
         place = f'<span class="place">{esc(job["place"])}</span>' if job.get("place") else ""
         exp_blocks.append(f"""
@@ -568,7 +568,7 @@ def save_docx() -> str:
     section_title("الخبرات العملية", "Experience")
     for i, job in enumerate(data["experience"]):
         end = "حتى الآن" if job.get("current") else job.get("end", "")
-        dates = f'{job.get("start","")} — {end}'
+        dates = f'{job.get("start","")} إلى {end}'
         par = para(space_before=0 if i == 0 else 8, space_after=1, keep=True)
         run(par, job["role"], size=10.6, bold=True, color=ink)
         run(par, "        \u200e" + dates + "\u200e", size=8, color=muted, ltr=True)
@@ -603,7 +603,7 @@ def save_docx() -> str:
             run(par, edu["note"], size=8.8, color=muted)
     par = para(space_after=1)
     run(par, "اللغات: ", size=9.0, bold=True, color=ink)
-    run(par, "  ·  ".join(f'{l["name"]} — {l["level"]}' for l in data["languages"]), size=9.0)
+    run(par, "  ·  ".join(f'{l["name"]}: {l["level"]}' for l in data["languages"]), size=9.0)
     par = para(space_after=2)
     run(par, "الدورات والشهادات: ", size=9.0, bold=True, color=ink)
     run(par, "  ·  ".join(data["certifications"]), size=9.0)

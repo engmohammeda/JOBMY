@@ -276,7 +276,7 @@ class Doc:
         self.c.rect(x, 0, bar, split, stroke=0, fill=1)
 
     def sec_head(self, num, title, en=None):
-        self.y -= 4.4 * MM * self.k
+        self.y -= 4.5 * MM * self.k
         size = self.fs(11.4)
         num_size = self.fs(7.2)
         self.text_right(self.right, self.y, f"{num:02d}", "SB", num_size, HexColor("#B4874A"), tracking=0.6)
@@ -410,7 +410,8 @@ def render(data, path, k=1.0, draw=True, prefs_fixed=None):
         d.y -= role_size * 1.35
         if draw:
             d.text_right(d.right, d.y, job["role"], "SB", role_size, INK)
-            dates = f'{job.get("start","")} — {job.get("end","")}'.strip(" —")
+            _s, _e = job.get("start", ""), job.get("end", "")
+            dates = f"{_s} إلى {_e}" if (_s and _e) else (_s or _e)
             d.text_left(d.left, d.y, dates, "R", d.fs(8), MUTED)
         org_size = d.fs(8.7)
         d.y -= org_size * 1.85
