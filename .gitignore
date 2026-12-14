@@ -20,3 +20,6 @@ __pycache__/
 *.png.tmp
 crop_*.png
 z_*.png
+
+# ── خطوط مولّد PDF (تُولَّد تلقائيًا من woff2) ──
+cv/.fonts-cache/

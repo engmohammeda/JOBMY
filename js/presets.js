@@ -1407,5 +1407,103 @@
     ]
   }));
 
+
+  /* ---------------- 11) النخبة — أخصائي خرائط جوجل والظهور المحلي ---------------- */
+  PRESETS.push({
+    name: 'محمد البخيتي — أخصائي خرائط جوجل (Google Maps)',
+    template: 'elite',
+    accent: '#1B3A5C',
+    accent2: '#B4874A',
+    lang: 'ar',
+    personal: Object.assign({}, CONTACT, {
+      jobTitle: 'أخصائي خرائط جوجل — Google Maps & Local SEO · ملفات الأنشطة التجارية · التقييمات · الدعم الفني',
+      summary: 'أخصائي خرائط جوجل يعمل على الجانبين التقني والعملي معًا: تأسيس ملفات الأنشطة التجارية والتحقق منها، وضبط بياناتها الأساسية — الاسم والعنوان والهاتف والفئات ومناطق الخدمة — ثم قياس الظهور المحلي وتحسينه، وإدارة التقييمات والردود، ومعالجة الإيقاف والملفات المكررة عبر قنوات الدعم والاستئناف. خلفيتي الإدارية والبيعية تجعلني قادرًا على تشخيص المشكلة بلغة صاحب النشاط، وتحويلها إلى تقرير واضح وخطة تنفيذ قابلة للقياس.'
+    }),
+    extra: {
+      mini: 'سيرة ذاتية',
+      english: 'Google Maps Specialist — Local SEO & Business Profiles',
+      intro: '',
+      highlights: [],
+      offerTitle: '', offerItems: [],
+      processTitle: '', process: [],
+      gridTitle: '', grid: [],
+      tools: [],
+      readinessTitle: 'الجاهزية',
+      readiness: [
+        'متاح للعمل فورًا — دوام كامل، حضوري في الرياض أو عن بُعد',
+        'مقيم في الرياض — البطحاء، انتقال مستقل والتزام بالمواعيد والتقارير'
+      ],
+      footerNote: 'سيرة ذاتية — محمد البخيتي · أخصائي خرائط جوجل والظهور المحلي · الرياض',
+      whatsapp: '966566743293'
+    },
+    experience: [
+      {
+        role: 'أخصائي خرائط جوجل والظهور المحلي',
+        company: 'مشاريع حرة — أنشطة تجارية',
+        start: '2024', end: 'الآن', current: false,
+        description: 'تأسيس ملفات Google Business Profile: الفئات الرئيسية والفرعية، الاسم الحقيقي، العنوان أو مناطق الخدمة، الساعات، السمات، والمنتجات والخدمات.\nإدارة التحقق (Verification): تجهيز أدلة النشاط (لافتة، فواتير، صور) ورفع فيديو التحقق ومعالجة أسباب الرفض المتكررة.\nمعالجة المشكلات: استئناف الملفات الموقوفة، دمج الملفات المكررة، تصحيح موقع الدبوس، وطلبات الملكية ونقل الإدارة.\nإدارة التقييمات: ردود موحّدة عربي/إنجليزي، الإبلاغ عن التقييمات المخالفة، ومتابعة الاعتراض حتى المعالجة.\nالظهور المحلي: توحيد NAP، Schema LocalBusiness، متابعة Geo-Grid، وتقرير أداء شهري يترجم إلى قرارات تنفيذية.'
+      },
+      {
+        role: 'مسؤول مبيعات وكاشير', company: 'متجر تجزئة',
+        start: '2025', end: '2026', current: false,
+        description: 'تعامل يومي مباشر مع العملاء: شرح، معالجة اعتراضات، وإتمام البيع — خبرة تُترجم إلى ردود تقييمات مقنعة وهادئة.\nشجّعت العملاء الراضين على تقييم المتجر على خرائط جوجل وتابعت الردود، وأعددت تقارير مبيعات على Excel بدقة.'
+      },
+      {
+        role: 'موظف إداري ومكتبي — خدمات المستندات', company: 'مكتبة ومركز خدمات',
+        start: '2023', end: '2025', current: false,
+        description: 'أعددت ونسّقت المستندات والخطابات بالعربية والإنجليزية وأرشفتها إلكترونيًا — أساس تجهيز ملفات التحقق والاستئناف.\nلخّصت المعاملات وجهّزت تقاريرها على Excel، ووظّفت أدوات الذكاء الاصطناعي في الصياغة والقوالب المتكررة.'
+      }
+    ],
+    education: [{
+      degree: 'دبلوم لمدة سنتين', school: '', start: '', end: '2026', current: false,
+      note: 'دقة وتنظيم بيانات وتحليل — خلفية تدعم القياس والتقارير.'
+    }],
+    skills: [
+      { name: 'إنشاء الملفات والتحقق', level: 5, group: 'Google Business Profile' },
+      { name: 'الفئات والسمات', level: 5, group: 'Google Business Profile' },
+      { name: 'مناطق الخدمة', level: 5, group: 'Google Business Profile' },
+      { name: 'ساعات العمل والعطلات', level: 5, group: 'Google Business Profile' },
+      { name: 'المنتجات والخدمات', level: 4, group: 'Google Business Profile' },
+      { name: 'المنشورات', level: 4, group: 'Google Business Profile' },
+      { name: 'الأسئلة والأجوبة', level: 4, group: 'Google Business Profile' },
+      { name: 'تصحيح موقع الدبوس', level: 5, group: 'خرائط جوجل — الجانب التقني' },
+      { name: 'دمج الملفات المكررة', level: 4, group: 'خرائط جوجل — الجانب التقني' },
+      { name: 'نقل الملكية والإدارة', level: 4, group: 'خرائط جوجل — الجانب التقني' },
+      { name: 'الإحداثيات وKML', level: 3, group: 'خرائط جوجل — الجانب التقني' },
+      { name: 'Business Profile API', level: 3, group: 'خرائط جوجل — الجانب التقني' },
+      { name: 'Places API — أساسيات', level: 3, group: 'خرائط جوجل — الجانب التقني' },
+      { name: 'توحيد NAP', level: 5, group: 'الظهور المحلي Local SEO' },
+      { name: 'الأدلة المحلية', level: 4, group: 'الظهور المحلي Local SEO' },
+      { name: 'شبكة Geo-Grid', level: 4, group: 'الظهور المحلي Local SEO' },
+      { name: 'Schema LocalBusiness', level: 4, group: 'الظهور المحلي Local SEO' },
+      { name: 'Search Console', level: 4, group: 'الظهور المحلي Local SEO' },
+      { name: 'GA4', level: 3, group: 'الظهور المحلي Local SEO' },
+      { name: 'سياسة تقييمات جوجل', level: 5, group: 'التقييمات والدعم الفني' },
+      { name: 'الإبلاغ والاعتراض', level: 4, group: 'التقييمات والدعم الفني' },
+      { name: 'تشخيص أسباب الإيقاف', level: 4, group: 'التقييمات والدعم الفني' },
+      { name: 'الاستئناف وإعادة التفعيل', level: 4, group: 'التقييمات والدعم الفني' },
+      { name: 'تذاكر الدعم والتوثيق', level: 5, group: 'التقييمات والدعم الفني' },
+      { name: 'Excel / Sheets', level: 5, group: 'أدوات وبيانات' },
+      { name: 'Looker Studio', level: 3, group: 'أدوات وبيانات' },
+      { name: 'BrightLocal', level: 3, group: 'أدوات وبيانات' },
+      { name: 'Local Falcon', level: 3, group: 'أدوات وبيانات' },
+      { name: 'Semrush', level: 3, group: 'أدوات وبيانات' },
+      { name: 'GMB Everywhere', level: 4, group: 'أدوات وبيانات' },
+      { name: 'ChatGPT / Gemini', level: 4, group: 'أدوات وبيانات' }
+    ],
+    languages: [
+      { name: 'العربية', level: 5, note: 'اللغة الأم', group: '' },
+      { name: 'الإنجليزية', level: 3, note: 'متوسط — قراءة وثائق Google التقنية', group: '' }
+    ],
+    projects: [],
+    certifications: [
+      { name: 'الحاسب الآلي — ICDL', issuer: '', year: '' },
+      { name: 'خدمة العملاء', issuer: '', year: '' },
+      { name: 'أدوات الذكاء الاصطناعي', issuer: '', year: '' },
+      { name: 'Google Analytics 4 — قيد الإنجاز', issuer: '', year: '' },
+      { name: 'Local SEO — قيد الإنجاز', issuer: '', year: '' }
+    ]
+  });
+
   window.CV_PRESETS = PRESETS;
 })();
